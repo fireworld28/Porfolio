@@ -3,25 +3,30 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mentions Légales — Jean-Paul SU XU (BTS SIO SLAM)</title>
+  <title>Mentions légales | Jean-Paul SU XU</title>
   <link rel="stylesheet" href="style.css">
+  <script src="animations.js" defer></script>
 </head>
 <body>
 
   <header class="site-header">
+    <div class="reading-progress" aria-hidden="true"></div>
     <div class="nav-container">
       <a href="index.html" class="brand">
         <span class="brand-badge">BTS SIO · SLAM</span>
         <span>Jean-Paul SU XU</span>
       </a>
-      <nav aria-label="Navigation principale">
+      <button type="button" class="menu-toggle" aria-label="Menu de navigation" aria-expanded="false" aria-controls="navigation" hidden>
+        <span></span><span></span>
+      </button>
+      <nav id="navigation" aria-label="Navigation principale">
         <ul class="nav-links">
           <li><a href="index.html">Profil</a></li>
-          <li><a href="formation.html">Formation & E5</a></li>
+          <li><a href="formation.html">Formation et E5</a></li>
           <li><a href="experience.html">Expérience</a></li>
           <li><a href="projet.html">Projets</a></li>
-          <li><a href="veille_technologique.html">Veille Technologique</a></li>
-          <li><a href="mention%20legal.html" class="active">Mentions Légales</a></li>
+          <li><a href="veille_technologique.html">Veille technologique</a></li>
+          <li><a href="mention%20legal.html" class="active" aria-current="page">Mentions légales</a></li>
         </ul>
       </nav>
     </div>
@@ -30,21 +35,20 @@
   <main>
     <section class="page-hero">
       <div class="container">
-        <span class="page-kicker">Conformité Juridique · LCEN & RGPD</span>
-        <h1 class="page-title">Mentions Légales</h1>
-        <p class="page-subtitle">
-          Informations légales relatives à l'édition, à l'hébergement et à la politique de confidentialité du portfolio numérique de Jean-Paul SU XU, conformément à la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique (LCEN).
-        </p>
+        <span class="page-kicker">LCEN et RGPD</span>
+        <h1 class="page-title">Mentions légales</h1>
+        <p class="page-subtitle">Je suis Jean-Paul SU XU, étudiant en BTS SIO option SLAM. Cette page présente les coordonnées de l’éditeur et de l’hébergeur, les conditions de réutilisation de mes travaux et la façon dont le site traite les données personnelles.</p>
       </div>
     </section>
 
+    <div class="ornament-divider" aria-hidden="true"></div>
     <section class="section">
       <div class="container">
         <div class="legal-grid">
           <div class="legal-card">
-            <h2>1. Présentation et éditeur du site</h2>
+            <h2>1. Éditeur du site</h2>
             <p><strong>Propriétaire et éditeur du site :</strong> Jean-Paul SU XU</p>
-            <p><strong>Statut :</strong> Étudiant en BTS SIO (Services Informatiques aux Organisations) — Option SLAM</p>
+            <p><strong>Statut :</strong> Étudiant en BTS SIO (Services Informatiques aux Organisations), option SLAM</p>
             <p><strong>Établissement de formation :</strong> Campus Charles de Foucauld</p>
             <p><strong>Adresse :</strong> 17 avenue de la Station, 93250 Villemomble, France</p>
             <p><strong>Téléphone :</strong> 07 67 27 82 61</p>
@@ -53,7 +57,7 @@
 
           <div class="legal-card">
             <h2>2. Hébergement du site</h2>
-            <p>Ce portfolio est hébergé via la plateforme <strong>GitHub Pages</strong> :</p>
+            <p>J’utilise <strong>GitHub Pages</strong> pour héberger ce portfolio.</p>
             <p><strong>Hébergeur :</strong> GitHub, Inc.</p>
             <p><strong>Adresse :</strong> 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis</p>
             <p><strong>Site Web :</strong> <a href="https://pages.github.com/" target="_blank" rel="noopener">https://pages.github.com</a></p>
@@ -62,20 +66,23 @@
           <div class="legal-card">
             <h2>3. Propriété intellectuelle</h2>
             <p>
-              L'ensemble de ce site (structure HTML/CSS, textes, documents téléchargeables et rendus 3D personnels réalisés sous Blender) relève de la législation française et internationale sur le droit d'auteur et la propriété intellectuelle.
+              Le droit d’auteur protège mes textes, mes documents, le code du site et mes rendus Blender. Les jurys du BTS SIO et les recruteurs peuvent les consulter dans le cadre de mon évaluation ou de ma candidature.
             </p>
             <p>
-              Toute reproduction, représentation, modification ou adaptation totale ou partielle du site ou de l'un de ses éléments, sans l'autorisation préalable de Jean-Paul SU XU, est interdite, hors consultation dans le cadre des jurys d'examen du BTS SIO et de recrutement professionnel.
+              Pour reproduire, diffuser, modifier ou adapter tout ou partie de ces travaux, merci de me demander mon accord au préalable, sauf dans les cas prévus par la loi.
             </p>
           </div>
 
           <div class="legal-card">
             <h2>4. Protection des données personnelles (RGPD)</h2>
             <p>
-              Ce site de portfolio à vocation académique et professionnelle <strong>ne collecte aucune donnée personnelle à l'insu des visiteurs</strong>, n'utilise aucun cookie publicitaire ou de profilage, et ne comporte pas de base de données de traçage.
+              Je publie mes coordonnées et mon CV pour le BTS SIO et pour mes candidatures. Je n’utilise ni cookies publicitaires ni outils de profilage.
             </p>
             <p>
-              Les informations personnelles figurant dans le CV et sur ce site sont publiées uniquement dans le cadre de l'évaluation du BTS SIO et de la recherche de stage ou d'emploi. Pour toute demande relative à ce site, vous pouvez écrire à <a href="mailto:jeanpaulsuxu@gmail.com">jeanpaulsuxu@gmail.com</a>.
+              Ce site héberge ses polices issues de Google Fonts. Le navigateur contacte les fournisseurs de flux RSS pour les actualités. Si un flux est inaccessible, le site interroge rss2json. Ces services reçoivent notamment l’adresse IP de la connexion.
+            </p>
+            <p>
+              Pour toute question sur vos données ou pour exercer vos droits, écrivez-moi à <a href="mailto:jeanpaulsuxu@gmail.com">jeanpaulsuxu@gmail.com</a>.
             </p>
           </div>
         </div>
@@ -85,17 +92,16 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>
-        <p class="mono">© 2025–2026 Jean-Paul SU XU — Portfolio BTS SIO Option SLAM</p>
-      </div>
+      <p class="mono">© 2025–2026 Jean-Paul SU XU | BTS SIO option SLAM</p>
       <ul class="footer-links">
-        <li><a href="index.html">Profil</a></li>
-        <li><a href="fichier%20a%20telecharger/CV%20Jean-Paul%20SU%20XU%20(1).pdf" target="_blank">CV (PDF)</a></li>
-        <li><a href="fichier%20a%20telecharger/tableau%20de%20synthese%20des%20competence.pdf" target="_blank">Tableau de synthèse</a></li>
+        <li><a href="fichier%20a%20telecharger/CV%20de%20Jean-Paul%20SuXu.pdf" target="_blank" rel="noopener">CV (PDF)</a></li>
+        <li><a href="fichier%20a%20telecharger/Tableau%20de%20synth%C3%A8se%20E5.pdf" target="_blank" rel="noopener">Tableau de synthèse E5 (PDF)</a></li>
+        <li><a href="mailto:jeanpaulsuxu@gmail.com">Me contacter</a></li>
         <li><a href="mention%20legal.html">Mentions légales</a></li>
       </ul>
     </div>
   </footer>
 
+  <button type="button" class="back-top" aria-label="Retour en haut" hidden><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 11l7-7 7 7 M12 4v16"/></svg></button>
 </body>
 </html>

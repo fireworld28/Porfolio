@@ -3,136 +3,121 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Expérience Professionnelle — Jean-Paul SU XU (BTS SIO SLAM)</title>
+  <title>Mes expériences | Jean-Paul SU XU</title>
   <link rel="stylesheet" href="style.css">
+  <script src="animations.js" defer></script>
 </head>
 <body>
 
   <header class="site-header">
+    <div class="reading-progress" aria-hidden="true"></div>
     <div class="nav-container">
       <a href="index.html" class="brand">
         <span class="brand-badge">BTS SIO · SLAM</span>
         <span>Jean-Paul SU XU</span>
       </a>
-      <nav aria-label="Navigation principale">
+      <button type="button" class="menu-toggle" aria-label="Menu de navigation" aria-expanded="false" aria-controls="navigation" hidden>
+        <span></span><span></span>
+      </button>
+      <nav id="navigation" aria-label="Navigation principale">
         <ul class="nav-links">
           <li><a href="index.html">Profil</a></li>
-          <li><a href="formation.html">Formation & E5</a></li>
-          <li><a href="experience.html" class="active">Expérience</a></li>
+          <li><a href="formation.html">Formation et E5</a></li>
+          <li><a href="experience.html" class="active" aria-current="page">Expérience</a></li>
           <li><a href="projet.html">Projets</a></li>
-          <li><a href="veille_technologique.html">Veille Technologique</a></li>
-          <li><a href="mention%20legal.html">Mentions Légales</a></li>
+          <li><a href="veille_technologique.html">Veille technologique</a></li>
+          <li><a href="mention%20legal.html">Mentions légales</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main>
-    <!-- EN-TÊTE -->
     <section class="page-hero">
       <div class="container">
-        <span class="page-kicker">Immersion en Entreprise & Savoir-Être</span>
-        <h1 class="page-title">Expériences Professionnelles & Recherche de Stage</h1>
-        <p class="page-subtitle">
-          Retour sur mes immersions en milieu professionnel, dont mon stage de développement chez Digital NEXT, et présentation de mes objectifs de stage technique dans le cadre du BTS SIO option SLAM.
-        </p>
+        <span class="page-kicker">BTS SIO · Option SLAM</span>
+        <h1 class="page-title">Mes expériences</h1>
+        <p class="page-subtitle">Entre mon stage chez Digital NEXT et les conférences auxquelles je participe, je découvre différentes façons de travailler dans l’informatique.</p>
       </div>
     </section>
 
-    <!-- STAGE DIGITAL NEXT -->
+    <div class="ornament-divider" aria-hidden="true"></div>
     <section class="section">
       <div class="container">
         <div class="section-header">
-          <div>
-            <span class="section-index">01 // Stage BTS SIO — Développement</span>
-            <h2 class="section-title">Stage en Entreprise — Digital NEXT</h2>
-          </div>
-          <span class="tag tag-accent">20/05/2026 – 26/06/2026</span>
+          <h2 class="section-title"><span class="section-index">01 // </span>Mon stage chez Digital NEXT</h2>
         </div>
-
         <div class="synthesis-banner">
           <div>
-            <div class="card-meta" style="margin-bottom: 1rem;">
-              <span class="tag tag-slam">Management &amp; Technology Consultant</span>
-              <span class="mono">14 Rue du Port, 92000 Nanterre</span>
-            </div>
-            <h3 class="card-title" style="font-size: 1.55rem;">Stage de développement et d'automatisation chez Digital NEXT</h3>
-            <p class="card-text">
-              Stage réalisé du 20 mai au 26 juin 2026 chez Digital NEXT, société de conseil en management et technologies. J'y ai travaillé sur la création et le déploiement de sites vitrines pour des entreprises, ainsi que sur l'automatisation de tâches et le développement d'outils autour des appels d'offres.
-            </p>
+            <span class="section-index">Nanterre · Mai et juin 2026</span>
+            <h3 class="card-title">Du site vitrine au tableau de bord musical</h3>
+            <p class="card-text">Pour mon stage de première année, j’ai rejoint Digital NEXT, une filiale de RBK Groupe. Avec mon binôme, on travaillait surtout à distance. On se répartissait les tâches sur Discord et on partageait le code sur GitHub.</p>
             <ul class="feature-list">
-              <li><strong>Automatisation de tâches</strong> : Création d'un workflow d'automatisation pour les appels d'offres (outils no-code type Make / n8n).</li>
-              <li><strong>Intelligence artificielle</strong> : Intégration d'une API d'IA pour analyser et résumer des appels d'offres.</li>
-              <li><strong>Sites vitrines</strong> : Conception de sites vitrines en rapport avec les entreprises, puis déploiement sur des plateformes d'hébergement Web (Hostinger).</li>
-              <li><strong>Données et tableau de bord</strong> : Gestion de la persistance et analyse des données avec TursoDB, et développement d'une application Web de type tableau de bord analytique.</li>
-              <li><strong>Détail des réalisations</strong> : Voir la page <a href="projet.html">Projets</a> et le <a href="fichier%20a%20telecharger/tableau%20de%20synthese%20E5.pdf" target="_blank">tableau de synthèse</a>.</li>
+              <li>Nous avons publié les sites de RBK Groupe et d’Upgrade Facilities sur Hostinger.</li>
+              <li>J’ai testé Make, n8n et Gemini pour trier les appels d’offres du BOAMP et en faire un résumé.</li>
+              <li>Pour JSM Label, j’ai relié une collecte de données Spotify à une base Turso et à un tableau de bord Streamlit.</li>
             </ul>
-            <div class="tech-stack">
-              <span class="tag">Make / n8n</span>
-              <span class="tag">API d'IA</span>
-              <span class="tag">TursoDB</span>
-              <span class="tag">Hostinger</span>
-              <span class="tag">Sites vitrines</span>
-              <span class="tag">Tableau de bord</span>
+            <div class="resource-links">
+              <a class="btn btn-primary" href="fichier%20a%20telecharger/Rapport_stage_SU_XU_Jean-Paul_SLAM.pdf" target="_blank" rel="noopener">Lire mon rapport de stage (PDF) →</a>
+              <a class="btn btn-outline" href="projet.html#stage">Voir mes six missions →</a>
             </div>
           </div>
-
           <div class="logo-preview">
-            <img src="image/digitalnext-logo.jpg" alt="Logo Digital NEXT — Management &amp; Technology Consultant">
+            <img src="image/digitalnext-logo.jpg" alt="Logo de Digital NEXT">
           </div>
         </div>
       </div>
     </section>
 
-    <!-- PREMIÈRE EXPÉRIENCE -->
+    <div class="ornament-divider" aria-hidden="true"></div>
     <section class="section">
       <div class="container">
         <div class="section-header">
-          <div>
-            <span class="section-index">02 // Première expérience en entreprise</span>
-            <h2 class="section-title">Stage en Entreprise — Primeur des Bourguignons</h2>
-          </div>
-          <span class="tag tag-accent">Août 2024 · 3 semaines</span>
+          <h2 class="section-title"><span class="section-index">02 // </span>Autres expériences et événements tech</h2>
         </div>
-
-        <div class="synthesis-banner">
-          <div>
-            <div class="card-meta" style="margin-bottom: 1rem;">
-              <span class="tag tag-slam">Commerce & Logistique</span>
-              <span class="mono">37 rue des Bourguignons, 92270 Bois-Colombes</span>
+        <div class="grid-2">
+          <article class="card">
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="tag tag-slam">Autre</span>
+                <span class="mono">Retour d’expérience</span>
+              </div>
+              <h3 class="card-title">Ma journée à AsyncConf</h3>
+              <p class="card-text">Deux amis m’ont invité à AsyncConf. J’y ai passé la journée sur place et suivi cinq conférences, trois le matin et deux l’après-midi.</p>
+              <ul class="feature-list">
+                <li>Lætitia Avrot a expliqué ce qui se passe quand on se connecte à PostgreSQL.</li>
+                <li>Damien Cavaillès a posé la question de la visibilité sur LinkedIn quand on travaille dans la tech.</li>
+                <li>Valériane Venance a détaillé ce que les directeurs techniques (CTO) regardent dans une candidature.</li>
+                <li>Avec FerrisKey, j’ai découvert un outil de gestion des identités et des accès (IAM) écrit en Rust, qui utilise OAuth 2.0 et OpenID Connect (OIDC).</li>
+                <li>Illian Azz a montré comment garder un jeu web fluide en temps réel avec Canvas, les Web Workers et les WebSockets.</li>
+              </ul>
+              <p class="card-text">À l’exposition rétro, j’ai pu suivre une multiplication en assembleur et voir le lien entre le code et l’architecture matérielle. J’ai aussi parlé d’hébergement avec Clever Cloud, de recrutement avec StackJobs et de Raspberry Pi avec Lætitia Avrot.</p>
+              <a class="btn btn-primary" href="fichier%20a%20telecharger/Compte%20rendu%20AsyncConf%20-%20Portfolio%20BTS%20SIO%20SLAM.pdf" target="_blank" rel="noopener">Lire mon compte rendu AsyncConf (PDF) →</a>
             </div>
-            <h3 class="card-title" style="font-size: 1.55rem;">Stage au sein du magasin Primeur des Bourguignons (Vert Vital)</h3>
-            <p class="card-text">
-              Ce stage de 3 semaines m'a permis de découvrir les exigences concrètes du monde professionnel, le sens des responsabilités, la ponctualité et la gestion de la relation client au quotidien.
-            </p>
-            <ul class="feature-list">
-              <li><strong>Accueil et accompagnement de la clientèle</strong> : Écoute active, conseil personnalisé et qualité du service.</li>
-              <li><strong>Préparation de produits en grande quantité</strong> : Organisation méthodique des flux et respect des délais.</li>
-              <li><strong>Tenue et réorganisation des rayons</strong> : Gestion visuelle des stocks, réassortiment et maintien de l'espace de vente.</li>
-              <li><strong>Compétences transversales acquises</strong> : Esprit d'équipe, réactivité face aux imprévus et autonomie opérationnelle.</li>
-            </ul>
-            <div class="tech-stack">
-              <span class="tag">Relation Client</span>
-              <span class="tag">Organisation & Logistique</span>
-              <span class="tag">Travail en équipe</span>
-              <span class="tag">Sens des responsabilités</span>
+          </article>
+          <article class="card">
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="tag tag-slam">Autre</span>
+                <span class="tag tag-accent">À venir</span>
+              </div>
+              <h3 class="card-title">Événement Claude d’Anthropic</h3>
+              <p>Je prévois d’assister très bientôt à un événement consacré à Claude. Pour ma veille sur l’IA, j’aimerais voir comment les développeurs utilisent les agents dans leurs outils de travail et comment ils vérifient le code proposé.</p>
+              <!-- TODO : ajouter le compte rendu de l’événement Claude -->
+              <p class="note">Je publierai ici mon compte rendu après l’événement.</p>
             </div>
-          </div>
-
-          <div class="synthesis-preview">
-            <img src="image/primeur.jpg" alt="Devanture du magasin Primeur des Bourguignons - Vert Vital">
-          </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- RECHERCHE DE STAGE BTS SIO SLAM -->
+    <div class="ornament-divider" aria-hidden="true"></div>
     <section class="section">
       <div class="container">
         <div class="section-header">
           <div>
-            <span class="section-index">03 // Objectif Professionnel BTS SIO SLAM</span>
-            <h2 class="section-title">En recherche d'un stage en Développement Informatique</h2>
+            <span class="section-index">03 // Recherche de stage</span>
+            <h2 class="section-title">Je cherche un stage en développement</h2>
           </div>
         </div>
 
@@ -140,18 +125,18 @@
           <div class="card">
             <div class="card-body">
               <div class="card-meta">
-                <span class="tag tag-slam">Stage BTS SIO 1<sup>re</sup> année</span>
+                <span class="tag tag-slam">BTS SIO · SLAM</span>
                 <span class="mono">Développement SLAM</span>
               </div>
-              <h3 class="card-title">Missions recherchées en entreprise</h3>
+              <h3 class="card-title">Ce que j’aimerais faire</h3>
               <p class="card-text">
-                Dans le cadre de ma première année de BTS SIO option SLAM au Campus Charles de Foucauld, je recherche un stage me permettant de mettre mes compétences techniques au service d'une équipe informatique :
+                J’aimerais rejoindre une équipe qui fait évoluer une application utilisée au quotidien. Voici les missions qui m’intéressent le plus.
               </p>
               <ul class="feature-list">
-                <li>Développement et évolution de sites ou d'applications Web (HTML5, CSS3, JavaScript, PHP).</li>
-                <li>Conception, interrogation et maintenance de bases de données (MySQL / SQL).</li>
-                <li>Écriture de scripts d'automatisation ou d'outils métiers en Python.</li>
-                <li>Participation aux tests, à la recette fonctionnelle et à la rédaction de documentation technique.</li>
+                <li>Ajouter des fonctionnalités à un site en PHP ou JavaScript.</li>
+                <li>Concevoir une base de données et écrire des requêtes SQL.</li>
+                <li>Automatiser une tâche répétitive avec Python.</li>
+                <li>Tester les modifications et rédiger un guide pour les utilisateurs.</li>
               </ul>
             </div>
           </div>
@@ -159,12 +144,12 @@
           <div class="card">
             <div class="card-body">
               <div class="card-meta">
-                <span class="tag tag-accent">Disponibilité & Contact</span>
+                <span class="tag tag-accent">Contact</span>
                 <span class="mono">Île-de-France</span>
               </div>
-              <h3 class="card-title">Me contacter pour une opportunité</h3>
+              <h3 class="card-title">Échangeons sur vos projets</h3>
               <p class="card-text">
-                Sérieux, curieux et doté d'une solide base logique, je suis prêt à m'investir pleinement dans les projets de votre structure.
+                Vous cherchez un stagiaire en Île-de-France ? Je serais ravi de discuter des besoins de votre équipe et de vous présenter mes projets.
               </p>
               <ul class="feature-list">
                 <li><strong>Candidat</strong> : Jean-Paul SU XU</li>
@@ -173,11 +158,11 @@
                 <li><strong>Adresse</strong> : 17 avenue de la Station, 93250 Villemomble</li>
               </ul>
               <div class="hero-actions" style="margin-bottom: 0; margin-top: auto;">
-                <a href="fichier%20a%20telecharger/CV%20Jean-Paul%20SU%20XU%20(1).pdf" class="btn btn-primary" target="_blank" download>
-                  Télécharger mon CV (PDF) ↗
+                <a href="fichier%20a%20telecharger/CV%20de%20Jean-Paul%20SuXu.pdf" class="btn btn-primary" download>
+                  Télécharger mon CV (PDF)
                 </a>
                 <a href="mailto:jeanpaulsuxu@gmail.com" class="btn btn-outline">
-                  M'envoyer un email →
+                  M’écrire →
                 </a>
               </div>
             </div>
@@ -189,17 +174,16 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>
-        <p class="mono">© 2025–2026 Jean-Paul SU XU — Portfolio BTS SIO Option SLAM</p>
-      </div>
+      <p class="mono">© 2025–2026 Jean-Paul SU XU | BTS SIO option SLAM</p>
       <ul class="footer-links">
-        <li><a href="index.html">Profil</a></li>
-        <li><a href="fichier%20a%20telecharger/CV%20Jean-Paul%20SU%20XU%20(1).pdf" target="_blank">CV (PDF)</a></li>
-        <li><a href="fichier%20a%20telecharger/tableau%20de%20synthese%20des%20competence.pdf" target="_blank">Tableau de synthèse</a></li>
+        <li><a href="fichier%20a%20telecharger/CV%20de%20Jean-Paul%20SuXu.pdf" target="_blank" rel="noopener">CV (PDF)</a></li>
+        <li><a href="fichier%20a%20telecharger/Tableau%20de%20synth%C3%A8se%20E5.pdf" target="_blank" rel="noopener">Tableau de synthèse E5 (PDF)</a></li>
+        <li><a href="mailto:jeanpaulsuxu@gmail.com">Me contacter</a></li>
         <li><a href="mention%20legal.html">Mentions légales</a></li>
       </ul>
     </div>
   </footer>
 
+  <button type="button" class="back-top" aria-label="Retour en haut" hidden><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 11l7-7 7 7 M12 4v16"/></svg></button>
 </body>
 </html>

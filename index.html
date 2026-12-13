@@ -3,130 +3,141 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Jean-Paul SU XU — Portfolio BTS SIO Option SLAM</title>
+  <title>Portfolio BTS SIO SLAM | Jean-Paul SU XU</title>
   <link rel="stylesheet" href="style.css">
+  <script src="animations.js" defer></script>
 </head>
 <body>
 
   <!-- NAVIGATION -->
   <header class="site-header">
+    <div class="reading-progress" aria-hidden="true"></div>
     <div class="nav-container">
       <a href="index.html" class="brand">
         <span class="brand-badge">BTS SIO · SLAM</span>
         <span>Jean-Paul SU XU</span>
       </a>
-      <nav aria-label="Navigation principale">
+      <button type="button" class="menu-toggle" aria-label="Menu de navigation" aria-expanded="false" aria-controls="navigation" hidden>
+        <span></span><span></span>
+      </button>
+      <nav id="navigation" aria-label="Navigation principale">
         <ul class="nav-links">
-          <li><a href="index.html" class="active">Profil</a></li>
-          <li><a href="formation.html">Formation & E5</a></li>
+          <li><a href="index.html" class="active" aria-current="page">Profil</a></li>
+          <li><a href="formation.html">Formation et E5</a></li>
           <li><a href="experience.html">Expérience</a></li>
           <li><a href="projet.html">Projets</a></li>
-          <li><a href="veille_technologique.html">Veille Technologique</a></li>
-          <li><a href="mention%20legal.html">Mentions Légales</a></li>
+          <li><a href="veille_technologique.html">Veille technologique</a></li>
+          <li><a href="mention%20legal.html">Mentions légales</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main class="profile">
     <!-- HERO SECTION -->
     <section class="hero">
       <div class="container hero-grid">
         <div>
           <div class="status-pill">
             <span class="status-dot"></span>
-            <span>Étudiant en 1<sup>re</sup> année de BTS SIO SLAM — En recherche de stage informatique</span>
+            <span>BTS SIO option SLAM · Je cherche un stage en développement</span>
           </div>
           <h1>
-            Jean-Paul SU XU, futur développeur <span class="serif-italic">d'applications métiers</span> & solutions logicielles.
+            Jean-Paul SU XU<br><span class="serif-italic">Développeur en formation</span>
           </h1>
           <p class="hero-lead">
-            Passionné par le développement informatique et doté d'un esprit rationnel forgé par un parcours scientifique (Mathématiques & Physique-Chimie), je prépare actuellement mon <strong>BTS Services Informatiques aux Organisations — Option SLAM</strong> au <strong>Campus Charles de Foucauld</strong>.
+            Je prépare mon <strong>BTS SIO option SLAM</strong> au Campus Charles de Foucauld. J’aime partir d’un besoin concret et imaginer l’application qui y répond. Chez Digital NEXT, j’ai par exemple travaillé sur un tableau de bord pour suivre les données Spotify d’un label.
           </p>
           <div class="hero-actions">
-            <a href="fichier%20a%20telecharger/CV de Jean-Paul SuXu.pdf" class="btn btn-primary" target="_blank" download>
-              Télécharger mon CV (PDF) ↗
+            <a href="fichier%20a%20telecharger/CV%20de%20Jean-Paul%20SuXu.pdf" class="btn btn-primary" download>
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12 M7 10l5 5 5-5 M4 15v5h16v-5"/></svg> Télécharger mon CV (PDF)
             </a>
-            <a href="fichier%20a%20telecharger/tableau%20de%20synthèse%20E5.pdf" class="btn btn-outline" target="_blank">
-              Tableau de synthèse E5 (PDF)
+            <a href="fichier%20a%20telecharger/Tableau%20de%20synth%C3%A8se%20E5.pdf" class="btn btn-outline" target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h9l5 5v13H5z M14 3v6h5 M9 13h6 M9 17h4"/></svg> Tableau de synthèse E5 (PDF)
             </a>
-            <a href="projet.html" class="btn btn-outline">
-              Découvrir mes réalisations →
+            <a href="projet.html" class="btn btn-link">
+              Voir mes projets →
             </a>
-          </div>
-
-          <div class="hero-quick-info">
-            <div>
-              <span class="quick-stat-label">Établissement</span>
-              <span class="quick-stat-value">Campus Charles de Foucauld</span>
-            </div>
-            <div>
-              <span class="quick-stat-label">Spécialité</span>
-              <span class="quick-stat-value">Option SLAM (Développement)</span>
-            </div>
-            <div>
-              <span class="quick-stat-label">Localisation</span>
-              <span class="quick-stat-value">Villemomble (93) / Île-de-France</span>
-            </div>
           </div>
         </div>
 
         <div class="hero-portrait-card">
-          <img src="image/jean-paul.png" alt="Portrait de Jean-Paul SU XU">
+          <div class="portrait-frame">
+            <img src="image/jean-paul.png" alt="Portrait de Jean-Paul SU XU">
+          </div>
           <div class="portrait-caption">
             <span>JEAN-PAUL SU XU</span>
             <span>PROMOTION 2025–2027</span>
+          </div>
+        </div>
+
+        <div class="hero-quick-info">
+          <div class="quick-stat">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 9l10-6 10 6-10 5z M6 11v6q6 5 12 0v-6 M22 9v8"/></svg>
+            <span class="quick-stat-label">Établissement</span>
+            <span class="quick-stat-value">Campus Charles de Foucauld</span>
+          </div>
+          <div class="quick-stat">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 7l-5 5 5 5 M17 7l5 5-5 5 M14 4l-4 16"/></svg>
+            <span class="quick-stat-label">Spécialité</span>
+            <span class="quick-stat-value">Développement d’applications</span>
+          </div>
+          <div class="quick-stat">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0 M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/></svg>
+            <span class="quick-stat-label">Localisation</span>
+            <span class="quick-stat-value">Villemomble (93)</span>
           </div>
         </div>
       </div>
     </section>
 
     <!-- MATRICE DE COMPÉTENCES ISSUES DU CV -->
-    <section class="section">
+    <div class="ornament-divider" aria-hidden="true"></div>
+    <section class="section skills-section">
       <div class="container">
         <div class="section-header">
           <div>
-            <span class="section-index">01 // Socle Technique & Compétences</span>
-            <h2 class="section-title">Stack technique & Outils maîtrisés</h2>
+            <span class="section-index">01 // Compétences</span>
+            <h2 class="section-title">Les outils que j’utilise</h2>
           </div>
-          <a href="fichier%20a%20telecharger/CV de Jean-Paul SuXu.pdf" class="btn btn-outline" target="_blank">Consulter le CV complet →</a>
+          <a href="fichier%20a%20telecharger/CV%20de%20Jean-Paul%20SuXu.pdf" class="btn btn-outline" target="_blank" rel="noopener">Consulter le CV complet →</a>
         </div>
 
         <div class="skills-matrix">
           <div class="skill-box">
-            <h3><span>Développement Web</span> <span class="mono">01</span></h3>
+            <h3><span>Développement web</span> <span class="mono">01</span></h3>
             <ul class="feature-list">
-              <li><strong>HTML5 / CSS3</strong> : Structuration sémantique, Flexbox, CSS Grid, Responsive Design</li>
-              <li><strong>JavaScript</strong> : Dynamisation Front-End et veille sur les frameworks (Vue.js, React, Svelte)</li>
-              <li><strong>PHP</strong> : Logique côté serveur et pages dynamiques</li>
+                <li>Je structure mes pages en <strong>HTML</strong> et j’adapte leur mise en page avec <strong>CSS</strong>.</li>
+                <li>J’utilise <strong>JavaScript</strong> pour les interactions dans le navigateur.</li>
+                <li>Je développe le côté serveur en <strong>PHP</strong> avec Laravel.</li>
             </ul>
           </div>
 
           <div class="skill-box">
-            <h3><span>Programmation & Données</span> <span class="mono">02</span></h3>
+            <h3><span>Code et données</span> <span class="mono">02</span></h3>
             <ul class="feature-list">
-              <li><strong>Python</strong> : Algorithmique, scripts et logique applicative</li>
-              <li><strong>MySQL / SQL</strong> : Modélisation relationnelle, requêtes et persistance des données</li>
-              <li><strong>Git & GitHub</strong> : Gestion de versions et déploiement Web</li>
+                <li>Je travaille la programmation objet en <strong>Java</strong> et j’automatise des tâches en <strong>Python</strong>.</li>
+                <li>J’écris des requêtes <strong>SQL</strong> avec MySQL ou Turso.</li>
+                <li>Avec <strong>Git et GitHub</strong>, je suis les modifications du code.</li>
             </ul>
           </div>
 
           <div class="skill-box">
-            <h3><span>Création 3D & Graphisme</span> <span class="mono">03</span></h3>
+            <h3><span>3D et graphisme</span> <span class="mono">03</span></h3>
             <ul class="feature-list">
-              <li><strong>Blender 3D</strong> : Modélisation polygonale, matériaux PBR, éclairage Cycles</li>
-              <li><strong>Adobe Photoshop</strong> : Retouche d'images et préparation d'assets visuels</li>
-              <li><strong>Microsoft Office</strong> : Rédaction technique et bureautique</li>
+                <li>Avec <strong>Blender</strong>, je modélise des objets et je teste les matériaux et l’éclairage.</li>
+                <li>Je retouche mes images dans <strong>Photoshop</strong>.</li>
+                <li>J’utilise <strong>Microsoft Office</strong> pour mes comptes rendus.</li>
             </ul>
           </div>
 
           <div class="skill-box">
-            <h3><span>Langues & Contact</span> <span class="mono">04</span></h3>
+            <h3><span>Langues et contact</span> <span class="mono">04</span></h3>
             <ul class="feature-list">
-              <li><strong>Langues parlées</strong> : Français, Anglais, Chinois</li>
-              <li><strong>Email</strong> : jeanpaulsuxu@gmail.com</li>
-              <li><strong>Téléphone</strong> : 07 67 27 82 61</li>
-              <li><strong>Mobilité</strong> : Villemomble (93250) & Grand Paris</li>
+                <li>Je parle français, anglais (B2) et chinois (B1).</li>
+                <li><a href="mailto:jeanpaulsuxu@gmail.com">jeanpaulsuxu@gmail.com</a></li>
+                <li><a href="tel:+33767278261">07 67 27 82 61</a></li>
+                <li>Je peux me déplacer dans le Grand Paris.</li>
             </ul>
           </div>
         </div>
@@ -134,12 +145,13 @@
     </section>
 
     <!-- APERÇU DU PARCOURS ET DES RÉALISATIONS -->
+    <div class="ornament-divider" aria-hidden="true"></div>
     <section class="section">
       <div class="container">
         <div class="section-header">
           <div>
-            <span class="section-index">02 // Vue d'ensemble du Portfolio</span>
-            <h2 class="section-title">Parcours, Projets & Veille Technologique</h2>
+            <span class="section-index">02 // Mon parcours</span>
+            <h2 class="section-title">Du BTS aux projets de stage</h2>
           </div>
         </div>
 
@@ -150,14 +162,14 @@
             </div>
             <div class="card-body">
               <div class="card-meta">
-                <span class="tag tag-slam">Formation & Épreuve E5</span>
-                <span class="mono">2021 – Aujourd'hui</span>
+                <span class="tag tag-slam">Formation et E5</span>
+                <span class="mono">2021 à aujourd’hui</span>
               </div>
-              <h3 class="card-title">Cursus BTS SIO SLAM & Lycée Charles de Foucauld</h3>
+              <h3 class="card-title">Pourquoi j’ai choisi le BTS SIO</h3>
               <p class="card-text">
-                Après un Baccalauréat Général (spécialités Mathématiques et Physique-Chimie, mention Assez Bien), j'ai intégré le BTS SIO option SLAM pour me spécialiser en génie logiciel.
+                Après un bac général en maths et en physique-chimie, j’ai choisi l’option SLAM pour apprendre à concevoir et à maintenir des applications.
               </p>
-              <a href="formation.html" class="btn btn-outline">Voir ma formation & l'épreuve E5 →</a>
+              <a href="formation.html" class="btn btn-outline">Ma formation et l’épreuve E5 →</a>
             </div>
           </article>
 
@@ -168,11 +180,11 @@
             <div class="card-body">
               <div class="card-meta">
                 <span class="tag tag-accent">Réalisations</span>
-                <span class="mono">Web & 3D</span>
+                <span class="mono">Code et 3D</span>
               </div>
-              <h3 class="card-title">Projets Informatiques & Modélisation 3D</h3>
+              <h3 class="card-title">Applications, sites web et 3D</h3>
               <p class="card-text">
-                Développement de ce E-Portfolio structuré pour le BTS SIO et réalisation de projets personnels de modélisation et rendu 3D sous Blender.
+                En cours, j’ai développé un bestiaire avec Laravel. En stage, j’ai publié des sites vitrines avec mon binôme. Je présente aussi mes premiers rendus sous Blender.
               </p>
               <a href="projet.html" class="btn btn-outline">Voir mes projets →</a>
             </div>
@@ -180,16 +192,16 @@
 
           <article class="card">
             <div class="card-media">
-              <img src="image/front%20end.png" alt="Veille technologique Frameworks JavaScript">
+              <img class="chart-thumbnail" src="image/boom-cve-2026.png" alt="Évolution du nombre de CVE publiées en 2026">
             </div>
             <div class="card-body">
               <div class="card-meta">
-                <span class="tag tag-slam">Veille Technologique</span>
+                <span class="tag tag-slam">Veille technologique</span>
                 <span class="mono">SLAM</span>
               </div>
-              <h3 class="card-title">Frameworks JavaScript & Authentification Cloud</h3>
+              <h3 class="card-title">IA et failles critiques du web</h3>
               <p class="card-text">
-                Suivi actif des architectures Front-End modernes (SSR, SSG, Vue 3.5, React, Svelte) et des standards de sécurité d'authentification via Feedly et Google Alerts.
+                Comment l'IA accélère-t-elle la découverte et l'exploitation des failles RCE critiques au cœur des moteurs d'exécution web ?
               </p>
               <a href="veille_technologique.html" class="btn btn-outline">Lire ma veille technologique →</a>
             </div>
@@ -199,23 +211,24 @@
     </section>
 
     <!-- ACCÈS DIRECT TABLEAU DE SYNTHÈSE -->
+    <div class="ornament-divider" aria-hidden="true"></div>
     <section class="section">
       <div class="container">
         <div class="synthesis-banner">
           <div>
-            <span class="section-index">03 // Document Officiel Examen BTS SIO</span>
+            <span class="section-index">03 // Épreuve E5</span>
             <h2 class="section-title" style="margin-bottom: 1rem;">
-              Tableau de Synthèse des Réalisations Professionnelles
+              Mon tableau de synthèse
             </h2>
             <p class="card-text">
-              Ce tableau officiel récapitule l'ensemble des compétences mises en œuvre au cours de ma formation en BTS SIO (Gérer le patrimoine informatique, Répondre aux incidents, Développer la présence en ligne, Travailler en mode projet, Mettre à disposition un service informatique et Organiser son développement professionnel).
+              Je m’appuie sur ce tableau pour préparer mon oral. Chaque ligne associe un projet de cours ou une mission de stage aux compétences que j’ai utilisées.
             </p>
             <div class="hero-actions" style="margin-bottom: 0;">
-              <a href="fichier%20a%20telecharger/tableau%20de%20synthese%20des%20competence.pdf" class="btn btn-primary" target="_blank" download>
-                Télécharger le Tableau de Synthèse (PDF) ↗
+              <a href="fichier%20a%20telecharger/Tableau%20de%20synth%C3%A8se%20E5.pdf" class="btn btn-primary" download>
+                Télécharger le tableau (PDF)
               </a>
               <a href="formation.html#epreuve-e5" class="btn btn-outline">
-                Détails des compétences évaluées →
+                Préparer l’épreuve E5 →
               </a>
             </div>
           </div>
@@ -227,20 +240,18 @@
     </section>
   </main>
 
-  <!-- FOOTER -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>
-        <p class="mono">© 2025–2026 Jean-Paul SU XU — Portfolio BTS SIO Option SLAM</p>
-      </div>
+      <p class="mono">© 2025–2026 Jean-Paul SU XU | BTS SIO option SLAM</p>
       <ul class="footer-links">
-        <li><a href="fichier%20a%20telecharger/CV de Jean-Paul SuXu.pdf" target="_blank">CV (PDF)</a></li>
-        <li><a href="fichier%20a%20telecharger/tableau%20de%20synthese%20des%20competence.pdf" target="_blank">Tableau de synthèse (PDF)</a></li>
-        <li><a href="mailto:jeanpaulsuxu@gmail.com">jeanpaulsuxu@gmail.com</a></li>
+        <li><a href="fichier%20a%20telecharger/CV%20de%20Jean-Paul%20SuXu.pdf" target="_blank" rel="noopener">CV (PDF)</a></li>
+        <li><a href="fichier%20a%20telecharger/Tableau%20de%20synth%C3%A8se%20E5.pdf" target="_blank" rel="noopener">Tableau de synthèse E5 (PDF)</a></li>
+        <li><a href="mailto:jeanpaulsuxu@gmail.com">Me contacter</a></li>
         <li><a href="mention%20legal.html">Mentions légales</a></li>
       </ul>
     </div>
   </footer>
 
+  <button type="button" class="back-top" aria-label="Retour en haut" hidden><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 11l7-7 7 7 M12 4v16"/></svg></button>
 </body>
 </html>

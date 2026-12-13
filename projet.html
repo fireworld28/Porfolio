@@ -3,357 +3,178 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Projets & Réalisations — Jean-Paul SU XU (BTS SIO SLAM)</title>
+  <title>Mes projets | Jean-Paul SU XU</title>
   <link rel="stylesheet" href="style.css">
+  <script src="animations.js" defer></script>
 </head>
 <body>
 
   <header class="site-header">
+    <div class="reading-progress" aria-hidden="true"></div>
     <div class="nav-container">
       <a href="index.html" class="brand">
         <span class="brand-badge">BTS SIO · SLAM</span>
         <span>Jean-Paul SU XU</span>
       </a>
-      <nav aria-label="Navigation principale">
+      <button type="button" class="menu-toggle" aria-label="Menu de navigation" aria-expanded="false" aria-controls="navigation" hidden>
+        <span></span><span></span>
+      </button>
+      <nav id="navigation" aria-label="Navigation principale">
         <ul class="nav-links">
           <li><a href="index.html">Profil</a></li>
-          <li><a href="formation.html">Formation & E5</a></li>
+          <li><a href="formation.html">Formation et E5</a></li>
           <li><a href="experience.html">Expérience</a></li>
-          <li><a href="projet.html" class="active">Projets</a></li>
-          <li><a href="veille_technologique.html">Veille Technologique</a></li>
-          <li><a href="mention%20legal.html">Mentions Légales</a></li>
+          <li><a href="projet.html" class="active" aria-current="page">Projets</a></li>
+          <li><a href="veille_technologique.html">Veille technologique</a></li>
+          <li><a href="mention%20legal.html">Mentions légales</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main>
-    <!-- EN-TÊTE -->
     <section class="page-hero">
       <div class="container">
-        <span class="page-kicker">Réalisations Académiques & Personnelles</span>
-        <h1 class="page-title">Projets Informatiques, Stage & Modélisation 3D</h1>
-        <p class="page-subtitle">
-          Présentation de mes réalisations en cours de formation et pendant mon stage chez Digital NEXT, ainsi que de ma progression technique en modélisation et rendu 3D sous Blender.
-        </p>
+        <span class="page-kicker">BTS SIO · Option SLAM</span>
+        <h1 class="page-title">Mes projets</h1>
+        <p class="page-subtitle">En cours, je développe des applications en Java et en PHP. Chez Digital NEXT, j’ai aussi travaillé sur des sites vitrines, des appels d’offres et des données musicales. Sur mon temps libre, je fais de la 3D avec Blender.</p>
       </div>
     </section>
 
-    <!-- PROJET INFORMATIQUE BTS SIO -->
-    <section class="section">
+    <div class="ornament-divider" aria-hidden="true"></div>
+    <section class="section" id="formation">
       <div class="container">
         <div class="section-header">
-          <div>
-            <span class="section-index">01 // Développement Web & Identité Numérique</span>
-            <h2 class="section-title">Projet Informatique — Création du E-Portfolio</h2>
-          </div>
-          <span class="tag tag-slam">12/11/2025 – Actuellement</span>
+          <h2 class="section-title"><span class="section-index">01 // </span>Projets réalisés en cours de formation</h2>
+          <span class="tag tag-slam">Depuis septembre 2026</span>
         </div>
-
-        <div class="synthesis-banner">
-          <div>
-            <div class="card-meta" style="margin-bottom: 1rem;">
-              <span class="tag tag-slam">Compétence B1.6 : Organiser son développement professionnel</span>
-              <span class="mono">HTML5 · CSS3 · GitHub</span>
-            </div>
-            <h3 class="card-title" style="font-size: 1.55rem;">Conception et déploiement de mon E-Portfolio BTS SIO SLAM</h3>
-            <p class="card-text">
-              Développement intégral d'un site Web statique multi-pages destiné à présenter mon parcours académique, mes compétences techniques, mes projets, ma veille technologique ainsi que mes pièces officielles pour les épreuves du BTS SIO.
-            </p>
-            <ul class="feature-list">
-              <li><strong>Architecture multi-pages sémantique</strong> : Structuration claire en 6 pages HTML5 interconnectées (Profil, Formation & E5, Expérience, Projets, Veille technologique, Mentions légales).</li>
-              <li><strong>Feuille de style centralisée</strong> : Conception d'un système de design éditorial en CSS3 (variables CSS, CSS Grid, Flexbox, responsive mobile/bureau).</li>
-              <li><strong>Gestion de versions & Hébergement</strong> : Publication du code source et suivi des mises à jour sur un dépôt GitHub.</li>
-            </ul>
-            <div class="tech-stack">
-              <span class="tag">HTML5</span>
-              <span class="tag">CSS3 Grid & Flexbox</span>
-              <span class="tag">Responsive Design</span>
-              <span class="tag">Git / GitHub</span>
-            </div>
-          </div>
-
-          <div class="synthesis-preview">
-            <img src="image/e-portfolio.jpg" alt="Illustration du projet E-Portfolio">
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- PROJETS DE FORMATION (TABLEAU DE SYNTHÈSE E5) -->
-    <section class="section">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <span class="section-index">02 // Réalisations en cours de formation (tableau de synthèse E5)</span>
-            <h2 class="section-title">Projets réalisés en cours de formation</h2>
-          </div>
-          <span class="tag tag-slam">15/09/2026 – en cours</span>
-        </div>
-        <p class="card-text" style="max-width: 760px; margin-bottom: 2rem;">Projets réalisés pendant ma formation au Campus Charles de Foucauld, tels qu'ils figurent dans mon tableau de synthèse des réalisations professionnelles (épreuve E5).</p>
-        <div class="grid-2">
+        <div class="grid-3">
           <article class="card">
             <div class="card-body">
               <div class="card-meta">
-                <span class="tag tag-slam">15/09/2026 – en cours</span>
-                <span class="mono">Réalisation en cours de formation</span>
+                <span class="tag tag-slam">Java</span>
+                <span class="tag tag-slam">JDBC</span>
+                <span class="tag tag-slam">SQL</span>
               </div>
-              <h3 class="card-title">Application Java — Gestion de parking</h3>
-              <p class="card-text">Développement d'une application Java de gestion de parking dans le cadre du BTS SIO SLAM.</p>
-              <ul class="feature-list">
-                <li>Développement d'une application métier en Java.</li>
-                <li>Suivi des demandes et corrections au fil du projet.</li>
-                <li>Tests et mise à disposition de l'application.</li>
-              </ul>
-              <div class="tech-stack">
-                <span class="tag">Java</span>
-              </div>
-              <h4 style="font-size: 0.95rem; margin: 0.75rem 0 0.5rem; border-top: 1px solid var(--border-light); padding-top: 0.9rem;">Compétences mises en œuvre :</h4>
-              <div class="tech-stack">
-                <span class="tag tag-slam">B1.2 Répondre aux incidents et aux demandes</span>
-                <span class="tag tag-slam">B1.4 Travailler en mode projet</span>
-                <span class="tag tag-slam">B1.5 Mettre à disposition un service</span>
-              </div>
+              <h3 class="card-title">Gestion du personnel en Java</h3>
+              <p class="card-text">Une application en ligne de commande pour gérer les employés de plusieurs ligues sportives.</p>
+              <a class="btn btn-outline" href="projets/personnel.html" aria-label="Voir le projet Gestion du personnel en Java">Voir le projet →</a>
             </div>
           </article>
           <article class="card">
             <div class="card-body">
               <div class="card-meta">
-                <span class="tag tag-slam">15/09/2026 – en cours</span>
-                <span class="mono">Réalisation en cours de formation</span>
+                <span class="tag tag-slam">Maquettage UI</span>
+                <span class="tag tag-slam">PHP</span>
+                <span class="tag tag-slam">Laravel</span>
+                <span class="tag tag-slam">React</span>
               </div>
-              <h3 class="card-title">Application Web Laravel — AltnGo</h3>
-              <p class="card-text">Développement d'une application Web avec le framework Laravel (projet AltnGo).</p>
-              <ul class="feature-list">
-                <li>Développement d'une application Web en PHP avec Laravel.</li>
-                <li>Travail en mode projet : analyse des objectifs, planification des activités.</li>
-                <li>Tests et mise à disposition du service.</li>
-              </ul>
-              <div class="tech-stack">
-                <span class="tag">PHP</span>
-                <span class="tag">Laravel</span>
-              </div>
-              <h4 style="font-size: 0.95rem; margin: 0.75rem 0 0.5rem; border-top: 1px solid var(--border-light); padding-top: 0.9rem;">Compétences mises en œuvre :</h4>
-              <div class="tech-stack">
-                <span class="tag tag-slam">B1.2 Répondre aux incidents et aux demandes</span>
-                <span class="tag tag-slam">B1.4 Travailler en mode projet</span>
-                <span class="tag tag-slam">B1.5 Mettre à disposition un service</span>
-              </div>
+              <h3 class="card-title">AltnGo</h3>
+              <p class="card-text">De la première maquette à l’application Laravel, j’ai travaillé sur les écrans et la navigation.</p>
+              <a class="btn btn-outline" href="projets/altngo.html" aria-label="Voir le projet AltnGo">Voir le projet →</a>
             </div>
           </article>
           <article class="card">
             <div class="card-body">
               <div class="card-meta">
-                <span class="tag tag-slam">15/09/2026 – en cours</span>
-                <span class="mono">Réalisation en cours de formation</span>
+                <span class="tag tag-slam">PHP</span>
+                <span class="tag tag-slam">Laravel</span>
+                <span class="tag tag-slam">Blade</span>
               </div>
-              <h3 class="card-title">Application PHP Laravel — Bestiaire</h3>
-              <p class="card-text">Développement d'une application PHP avec le framework Laravel (projet Bestiaire).</p>
-              <ul class="feature-list">
-                <li>Développement d'une application en PHP avec Laravel.</li>
-                <li>Traitement des demandes concernant l'application.</li>
-                <li>Organisation du travail en mode projet.</li>
-              </ul>
-              <div class="tech-stack">
-                <span class="tag">PHP</span>
-                <span class="tag">Laravel</span>
-              </div>
-              <h4 style="font-size: 0.95rem; margin: 0.75rem 0 0.5rem; border-top: 1px solid var(--border-light); padding-top: 0.9rem;">Compétences mises en œuvre :</h4>
-              <div class="tech-stack">
-                <span class="tag tag-slam">B1.2 Répondre aux incidents et aux demandes</span>
-                <span class="tag tag-slam">B1.4 Travailler en mode projet</span>
-              </div>
-            </div>
-          </article>
-          <article class="card">
-            <div class="card-body">
-              <div class="card-meta">
-                <span class="tag tag-slam">15/09/2026 – en cours</span>
-                <span class="mono">Réalisation en cours de formation</span>
-              </div>
-              <h3 class="card-title">Maquette du site — AltnGo</h3>
-              <p class="card-text">Réalisation de la maquette du site AltnGo, en amont du développement de l'application Web.</p>
-              <ul class="feature-list">
-                <li>Conception de la maquette des pages du site.</li>
-                <li>Prise en compte des demandes et des besoins du projet.</li>
-                <li>Organisation et planification du travail en mode projet.</li>
-              </ul>
-              <div class="tech-stack">
-                <span class="tag">Maquettage</span>
-                <span class="tag">Conception UI</span>
-              </div>
-              <h4 style="font-size: 0.95rem; margin: 0.75rem 0 0.5rem; border-top: 1px solid var(--border-light); padding-top: 0.9rem;">Compétences mises en œuvre :</h4>
-              <div class="tech-stack">
-                <span class="tag tag-slam">B1.2 Répondre aux incidents et aux demandes</span>
-                <span class="tag tag-slam">B1.4 Travailler en mode projet</span>
-              </div>
+              <h3 class="card-title">Bestiaire</h3>
+              <p class="card-text">Un catalogue de créatures à parcourir et à enrichir grâce à un formulaire Laravel.</p>
+              <a class="btn btn-outline" href="projets/bestiaire.html" aria-label="Voir le projet Bestiaire">Voir le projet →</a>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- RÉALISATIONS DU STAGE DIGITAL NEXT -->
-    <section class="section">
+    <div class="ornament-divider" aria-hidden="true"></div>
+    <section class="section" id="stage">
       <div class="container">
         <div class="section-header">
-          <div>
-            <span class="section-index">03 // Réalisations en milieu professionnel — Stage Digital NEXT</span>
-            <h2 class="section-title">Réalisations de mon stage chez Digital NEXT</h2>
-          </div>
-          <span class="tag tag-accent">20/05/2026 – 26/06/2026</span>
+          <h2 class="section-title"><span class="section-index">02 // </span>Réalisations de mon stage chez Digital NEXT</h2>
+          <span class="tag tag-accent">Mai et juin 2026</span>
         </div>
-        <p class="card-text" style="max-width: 760px; margin-bottom: 2rem;">Missions réalisées pendant mon stage de première année chez Digital NEXT (Nanterre), regroupées avec les compétences du tableau de synthèse. Voir aussi la page <a href="experience.html">Expérience</a>.</p>
-        <div class="grid-2">
+        <div class="grid-3">
           <article class="card">
             <div class="card-body">
               <div class="card-meta">
-                <span class="tag tag-accent">20/05/2026 – 26/06/2026</span>
-                <span class="mono">Stage Digital NEXT</span>
+                <span class="tag tag-accent">HTML</span>
+                <span class="tag tag-accent">CSS</span>
+                <span class="tag tag-accent">GitHub</span>
               </div>
-              <h3 class="card-title">Conception de sites vitrines pour l'entreprise</h3>
-              <p class="card-text">Création de sites vitrines en rapport avec les entreprises, pendant mon stage chez Digital NEXT.</p>
-              <ul class="feature-list">
-                <li>Conception de sites vitrines destinés à présenter des entreprises en ligne.</li>
-                <li>Contribution à la présence en ligne de l'organisation.</li>
-                <li>Travail en mode projet avec suivi des tâches.</li>
-              </ul>
-              <div class="tech-stack">
-                <span class="tag">HTML</span>
-                <span class="tag">CSS</span>
-                <span class="tag">JavaScript</span>
-              </div>
-              <h4 style="font-size: 0.95rem; margin: 0.75rem 0 0.5rem; border-top: 1px solid var(--border-light); padding-top: 0.9rem;">Compétences mises en œuvre :</h4>
-              <div class="tech-stack">
-                <span class="tag tag-accent">B1.2 Répondre aux incidents et aux demandes</span>
-                <span class="tag tag-accent">B1.3 Développer la présence en ligne</span>
-                <span class="tag tag-accent">B1.4 Travailler en mode projet</span>
-              </div>
+              <h3 class="card-title">Conception de sites vitrines</h3>
+              <p class="card-text">J’ai préparé les pages de Digital NEXT, de RBK Groupe et d’Upgrade Facilities avec mon binôme.</p>
+              <a class="btn btn-outline" href="projets/sites-vitrines.html" aria-label="Voir le projet Conception de sites vitrines">Voir le projet →</a>
             </div>
           </article>
           <article class="card">
             <div class="card-body">
               <div class="card-meta">
-                <span class="tag tag-accent">20/05/2026 – 26/06/2026</span>
-                <span class="mono">Stage Digital NEXT</span>
+                <span class="tag tag-accent">Hostinger</span>
+                <span class="tag tag-accent">HTML</span>
+                <span class="tag tag-accent">CSS</span>
+                <span class="tag tag-accent">HTTPS</span>
               </div>
-              <h3 class="card-title">Déploiement de sites vitrines sur Hostinger</h3>
-              <p class="card-text">Déploiement des sites créés sur une plateforme d'hébergement Web (Hostinger).</p>
-              <ul class="feature-list">
-                <li>Mise en ligne des sites vitrines sur la plateforme Hostinger.</li>
-                <li>Vérification du fonctionnement du service après déploiement.</li>
-                <li>Accompagnement des utilisateurs dans la mise en place du service.</li>
-              </ul>
-              <div class="tech-stack">
-                <span class="tag">Hostinger</span>
-                <span class="tag">Hébergement Web</span>
-                <span class="tag">Déploiement</span>
-              </div>
-              <h4 style="font-size: 0.95rem; margin: 0.75rem 0 0.5rem; border-top: 1px solid var(--border-light); padding-top: 0.9rem;">Compétences mises en œuvre :</h4>
-              <div class="tech-stack">
-                <span class="tag tag-accent">B1.1 Gérer le patrimoine informatique</span>
-                <span class="tag tag-accent">B1.4 Travailler en mode projet</span>
-                <span class="tag tag-accent">B1.5 Mettre à disposition un service</span>
-              </div>
+              <h3 class="card-title">Déploiement sur Hostinger</h3>
+              <p class="card-text">J’ai participé à la mise en ligne des sites de RBK Groupe et d’Upgrade Facilities.</p>
+              <a class="btn btn-outline" href="projets/hostinger.html" aria-label="Voir le projet Déploiement sur Hostinger">Voir le projet →</a>
             </div>
           </article>
           <article class="card">
             <div class="card-body">
               <div class="card-meta">
-                <span class="tag tag-accent">20/05/2026 – 26/06/2026</span>
-                <span class="mono">Stage Digital NEXT</span>
+                <span class="tag tag-accent">n8n</span>
+                <span class="tag tag-accent">Make</span>
+                <span class="tag tag-accent">API BOAMP</span>
+                <span class="tag tag-accent">JSON</span>
               </div>
-              <h3 class="card-title">Automatisation sous n8n — Appels d'offres</h3>
-              <p class="card-text">Développement d'une solution d'automatisation sous n8n pour traiter des appels d'offres (automatisation des tâches).</p>
-              <ul class="feature-list">
-                <li>Création d'un workflow automatisé de traitement des appels d'offres.</li>
-                <li>Gestion des ressources numériques utilisées par le workflow.</li>
-                <li>Traitement des demandes d'évolution de la solution.</li>
-              </ul>
-              <div class="tech-stack">
-                <span class="tag">n8n</span>
-                <span class="tag">Automatisation</span>
-                <span class="tag">Workflow</span>
-              </div>
-              <h4 style="font-size: 0.95rem; margin: 0.75rem 0 0.5rem; border-top: 1px solid var(--border-light); padding-top: 0.9rem;">Compétences mises en œuvre :</h4>
-              <div class="tech-stack">
-                <span class="tag tag-accent">B1.1 Gérer le patrimoine informatique</span>
-                <span class="tag tag-accent">B1.2 Répondre aux incidents et aux demandes</span>
-              </div>
+              <h3 class="card-title">Appels d’offres avec n8n</h3>
+              <p class="card-text">J’ai testé un scénario pour trier les annonces de marchés publics et éviter les doublons.</p>
+              <a class="btn btn-outline" href="projets/n8n.html" aria-label="Voir le projet Appels d’offres avec n8n">Voir le projet →</a>
             </div>
           </article>
           <article class="card">
             <div class="card-body">
               <div class="card-meta">
-                <span class="tag tag-accent">20/05/2026 – 26/06/2026</span>
-                <span class="mono">Stage Digital NEXT</span>
+                <span class="tag tag-accent">API Gemini</span>
+                <span class="tag tag-accent">Make</span>
+                <span class="tag tag-accent">n8n</span>
+                <span class="tag tag-accent">Gmail</span>
               </div>
-              <h3 class="card-title">Intégration d'une API d'IA — Analyse et résumé d'appels d'offres</h3>
-              <p class="card-text">Intégration d'une API d'intelligence artificielle pour analyser et résumer automatiquement des appels d'offres.</p>
-              <ul class="feature-list">
-                <li>Appel d'une API d'IA depuis la solution d'automatisation.</li>
-                <li>Production de résumés d'appels d'offres exploitables.</li>
-                <li>Tests et mise à disposition du service aux utilisateurs.</li>
-              </ul>
-              <div class="tech-stack">
-                <span class="tag">API d'IA</span>
-                <span class="tag">Automatisation</span>
-              </div>
-              <h4 style="font-size: 0.95rem; margin: 0.75rem 0 0.5rem; border-top: 1px solid var(--border-light); padding-top: 0.9rem;">Compétences mises en œuvre :</h4>
-              <div class="tech-stack">
-                <span class="tag tag-accent">B1.2 Répondre aux incidents et aux demandes</span>
-                <span class="tag tag-accent">B1.5 Mettre à disposition un service</span>
-              </div>
+              <h3 class="card-title">Analyse et résumé avec Gemini</h3>
+              <p class="card-text">J’ai intégré une API d’IA au prototype de veille pour préparer un courriel de synthèse.</p>
+              <a class="btn btn-outline" href="projets/gemini.html" aria-label="Voir le projet Analyse et résumé avec Gemini">Voir le projet →</a>
             </div>
           </article>
           <article class="card">
             <div class="card-body">
               <div class="card-meta">
-                <span class="tag tag-accent">20/05/2026 – 26/06/2026</span>
-                <span class="mono">Stage Digital NEXT</span>
+                <span class="tag tag-accent">Python</span>
+                <span class="tag tag-accent">Spotipy</span>
+                <span class="tag tag-accent">TursoDB</span>
+                <span class="tag tag-accent">SQL</span>
+                <span class="tag tag-accent">GitHub Actions</span>
               </div>
-              <h3 class="card-title">Persistance et analyse des données — TursoDB</h3>
-              <p class="card-text">Gestion de la persistance et de l'analyse des données avec TursoDB.</p>
-              <ul class="feature-list">
-                <li>Stockage des données traitées dans une base TursoDB.</li>
-                <li>Exploitation des données pour l'analyse.</li>
-                <li>Traitement des demandes concernant l'application.</li>
-              </ul>
-              <div class="tech-stack">
-                <span class="tag">TursoDB</span>
-                <span class="tag">Base de données</span>
-                <span class="tag">SQL</span>
-              </div>
-              <h4 style="font-size: 0.95rem; margin: 0.75rem 0 0.5rem; border-top: 1px solid var(--border-light); padding-top: 0.9rem;">Compétences mises en œuvre :</h4>
-              <div class="tech-stack">
-                <span class="tag tag-accent">B1.2 Répondre aux incidents et aux demandes</span>
-              </div>
+              <h3 class="card-title">Données Spotify avec TursoDB</h3>
+              <p class="card-text">Pour JSM Label, j’ai mis en place un historique des relevés Spotify dans une base SQL.</p>
+              <a class="btn btn-outline" href="projets/tursodb.html" aria-label="Voir le projet Données Spotify avec TursoDB">Voir le projet →</a>
             </div>
           </article>
           <article class="card">
             <div class="card-body">
               <div class="card-meta">
-                <span class="tag tag-accent">20/05/2026 – 26/06/2026</span>
-                <span class="mono">Stage Digital NEXT</span>
+                <span class="tag tag-accent">Python</span>
+                <span class="tag tag-accent">Streamlit</span>
+                <span class="tag tag-accent">Plotly</span>
+                <span class="tag tag-accent">Pandas</span>
+                <span class="tag tag-accent">TursoDB</span>
               </div>
-              <h3 class="card-title">Application Web — Tableau de bord analytique</h3>
-              <p class="card-text">Développement d'une application Web de type tableau de bord analytique pendant mon stage.</p>
-              <ul class="feature-list">
-                <li>Développement d'un tableau de bord pour visualiser et analyser les données.</li>
-                <li>Participation à l'évolution d'un site Web exploitant les données de l'organisation.</li>
-                <li>Tests et mise à disposition du tableau de bord aux utilisateurs.</li>
-              </ul>
-              <div class="tech-stack">
-                <span class="tag">Application Web</span>
-                <span class="tag">Tableau de bord</span>
-                <span class="tag">TursoDB</span>
-              </div>
-              <h4 style="font-size: 0.95rem; margin: 0.75rem 0 0.5rem; border-top: 1px solid var(--border-light); padding-top: 0.9rem;">Compétences mises en œuvre :</h4>
-              <div class="tech-stack">
-                <span class="tag tag-accent">B1.2 Répondre aux incidents et aux demandes</span>
-                <span class="tag tag-accent">B1.3 Développer la présence en ligne</span>
-                <span class="tag tag-accent">B1.5 Mettre à disposition un service</span>
-              </div>
+              <h3 class="card-title">Tableau de bord JSM Label</h3>
+              <p class="card-text">Une application web pour suivre les indicateurs Spotify d’un artiste et comparer plusieurs périodes.</p>
+              <a class="btn btn-outline" href="projets/jsm-label.html" aria-label="Voir le projet Tableau de bord JSM Label">Voir le projet →</a>
             </div>
           </article>
         </div>
@@ -361,11 +182,12 @@
     </section>
 
     <!-- PROJETS PERSONNELS : MODÉLISATION & RENDU 3D -->
+    <div class="ornament-divider" aria-hidden="true"></div>
     <section class="section">
       <div class="container">
         <div class="section-header">
           <div>
-            <span class="section-index">04 // Projets Personnels · Conception & Rendu 3D (Blender)</span>
+            <span class="section-index">03 // Projets personnels : Modélisation 3D</span>
             <h2 class="section-title">Progression en Modélisation 3D : du premier au dernier projet</h2>
           </div>
         </div>
@@ -381,7 +203,7 @@
                 <span class="tag">Juin 2025 – Actuellement</span>
                 <span class="mono">Étape 01 · Acquisition des bases</span>
               </div>
-              <h3 class="card-title">Premier Projet — Modélisation 3D Géométrique</h3>
+              <h3 class="card-title">Premier Projet | Modélisation 3D Géométrique</h3>
               <p class="card-text">
                 Première réalisation personnelle sous <strong>Blender</strong> visant à acquérir les fondamentaux de la modélisation polygonale et de la géométrie dans l'espace 3D.
               </p>
@@ -408,7 +230,7 @@
                 <span class="tag tag-accent">Août 2025 – Actuellement</span>
                 <span class="mono">Étape 02 · Scène complexe & Rendu</span>
               </div>
-              <h3 class="card-title">Dernier Projet — Scène Complexe & Rendu Photoréaliste</h3>
+              <h3 class="card-title">Dernier Projet | Scène Complexe & Rendu Photoréaliste</h3>
               <p class="card-text">
                 Projet d'approfondissement illustrant ma progression rapide sur <strong>Blender</strong> avec une scène complète combinant modélisation organique, matériaux avancés et éclairage réaliste.
               </p>
@@ -431,17 +253,16 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>
-        <p class="mono">© 2025–2026 Jean-Paul SU XU — Portfolio BTS SIO Option SLAM</p>
-      </div>
+      <p class="mono">© 2025–2026 Jean-Paul SU XU | BTS SIO option SLAM</p>
       <ul class="footer-links">
-        <li><a href="index.html">Profil</a></li>
-        <li><a href="fichier%20a%20telecharger/CV%20Jean-Paul%20SU%20XU%20(1).pdf" target="_blank">CV (PDF)</a></li>
-        <li><a href="fichier%20a%20telecharger/tableau%20de%20synthese%20des%20competence.pdf" target="_blank">Tableau de synthèse</a></li>
+        <li><a href="fichier%20a%20telecharger/CV%20de%20Jean-Paul%20SuXu.pdf" target="_blank" rel="noopener">CV (PDF)</a></li>
+        <li><a href="fichier%20a%20telecharger/Tableau%20de%20synth%C3%A8se%20E5.pdf" target="_blank" rel="noopener">Tableau de synthèse E5 (PDF)</a></li>
+        <li><a href="mailto:jeanpaulsuxu@gmail.com">Me contacter</a></li>
         <li><a href="mention%20legal.html">Mentions légales</a></li>
       </ul>
     </div>
   </footer>
 
+  <button type="button" class="back-top" aria-label="Retour en haut" hidden><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 11l7-7 7 7 M12 4v16"/></svg></button>
 </body>
 </html>

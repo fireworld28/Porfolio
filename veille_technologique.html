@@ -3,332 +3,220 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Veille Technologique — Jean-Paul SU XU (BTS SIO SLAM)</title>
+  <title>Veille technologique | Jean-Paul SU XU</title>
   <link rel="stylesheet" href="style.css">
+  <script src="animations.js" defer></script>
 </head>
 <body>
 
   <header class="site-header">
+    <div class="reading-progress" aria-hidden="true"></div>
     <div class="nav-container">
       <a href="index.html" class="brand">
         <span class="brand-badge">BTS SIO · SLAM</span>
         <span>Jean-Paul SU XU</span>
       </a>
-      <nav aria-label="Navigation principale">
+      <button type="button" class="menu-toggle" aria-label="Menu de navigation" aria-expanded="false" aria-controls="navigation" hidden>
+        <span></span><span></span>
+      </button>
+      <nav id="navigation" aria-label="Navigation principale">
         <ul class="nav-links">
           <li><a href="index.html">Profil</a></li>
-          <li><a href="formation.html">Formation & E5</a></li>
+          <li><a href="formation.html">Formation et E5</a></li>
           <li><a href="experience.html">Expérience</a></li>
           <li><a href="projet.html">Projets</a></li>
-          <li><a href="veille_technologique.html" class="active">Veille Technologique</a></li>
-          <li><a href="mention%20legal.html">Mentions Légales</a></li>
+          <li><a href="veille_technologique.html" class="active" aria-current="page">Veille technologique</a></li>
+          <li><a href="mention%20legal.html">Mentions légales</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main>
-    <!-- EN-TÊTE -->
     <section class="page-hero">
       <div class="container">
-        <span class="page-kicker">Compétence B1.6 // Organiser son développement professionnel</span>
-        <h1 class="page-title">Veille Technologique</h1>
-        <p class="page-subtitle">
-          Mon sujet de veille actuel porte sur <strong>les vulnérabilités dans les langages de programmation</strong>. Mes deux premiers sujets (<strong>les Frameworks JavaScript modernes</strong> et <strong>la sécurisation de l'authentification Web &amp; Cloud</strong>) sont conservés en bas de page.
-        </p>
+        <span class="page-kicker">Veille technologique · BTS SIO SLAM</span>
+        <h1 class="page-title long-title">Comment l'IA accélère-t-elle la découverte et l'exploitation des failles RCE critiques au cœur des moteurs d'exécution web ?</h1>
+        <p class="page-subtitle">Je code en PHP et en Java. Quand une faille touche le moteur qui exécute mon code, je veux savoir à quel moment un correctif est disponible et de combien de temps je dispose pour l’appliquer.</p>
       </div>
     </section>
 
-    <!-- NOUVEAU SUJET -->
+    <div class="ornament-divider" aria-hidden="true"></div>
     <section class="section">
       <div class="container">
         <div class="section-header">
-          <div>
-            <span class="section-index">01 // Sujet de veille actuel</span>
-            <h2 class="section-title">Vulnérabilités dans les langages de programmation</h2>
-          </div>
-          <span class="tag tag-accent">Sujet actuel</span>
+          <h2 class="section-title"><span class="section-index">01 // </span>Ce que je cherche à comprendre</h2>
+          <span class="tag tag-slam">B1.6 · Organiser son développement professionnel</span>
         </div>
-
-        <div class="card">
-          <div class="card-body">
-            <div class="card-meta">
-              <span class="tag tag-accent">Thématique 03 · Cybersécurité</span>
-              <span class="mono">Nouveau sujet · placé en tête</span>
-            </div>
-            <h3 class="card-title">Failles, CVE et correctifs touchant les langages, runtimes et SDK</h3>
-            <p class="card-text">
-              Je suis les failles de sécurité (CVE, exécution de code à distance, correctifs) qui touchent les langages de programmation, leurs compilateurs, interpréteurs, runtimes et SDK. Ce sujet me concerne directement : <strong>PHP, Java, Python et JavaScript</strong> font partie de mes langages, et mes projets utilisent <strong>PHP / Laravel</strong>.
-            </p>
-
-            <div class="motif-box">
-              <strong class="motif-label">Motif du changement de sujet</strong>
-              <p>
-                J'ai changé de sujet de veille parce que j'en discute davantage avec mon groupe d'amis. Je trouve plus intéressant d'en parler avec eux et de chercher des informations réelles et actuelles : cela me motive à suivre ma veille régulièrement et à partager ce que je découvre.
-              </p>
-            </div>
-
-            <ul class="feature-list">
-              <li><strong>Justification</strong> : Une faille dans un langage ou un framework touche toutes les applications qui l'utilisent. Savoir la repérer et appliquer le correctif fait partie du métier de développeur SLAM.</li>
-              <li><strong>Applications pratiques</strong> : Vérifier les versions de PHP / Laravel utilisées dans mes projets, repérer les avis de sécurité qui les concernent et adopter de meilleures pratiques de développement.</li>
-              <li><strong>Outils utilisés</strong> : Deux flux RSS générés avec RSS.app (une veille d'actualités et une source officielle) et mes discussions au sein de groupe Instagram.</li>
-            </ul>
-
-            <div class="tech-stack">
-              <span class="tag">CVE</span>
-              <span class="tag">Failles de sécurité</span>
-              <span class="tag">PHP / Laravel</span>
-              <span class="tag">Python / Java / JavaScript</span>
-              <span class="tag">CERT-FR</span>
-            </div>
-          </div>
+        <div class="skill-box">
+          <p>Une faille RCE peut permettre l’exécution de code à distance. Pour chaque cas, je compare la date de la découverte, celle du correctif et celle des premières attaques signalées.</p>
+          <p>Je cherche ensuite ce que les sources confirment sur le rôle de l’IA. Une attaque observée quelques heures après une publication ne suffit pas à prouver qu’un agent IA a participé à sa préparation.</p>
         </div>
       </div>
     </section>
 
-    <!-- FLUX RSS -->
+    <div class="ornament-divider" aria-hidden="true"></div>
     <section class="section">
       <div class="container">
         <div class="section-header">
-          <div>
-            <span class="section-index">02 // Flux RSS suivis</span>
-            <h2 class="section-title">Mes deux sources de veille</h2>
-          </div>
-          <span class="tag tag-slam">Mise à jour : 23/11/2026</span>
+          <h2 class="section-title"><span class="section-index">02 // </span>Mes sources de veille</h2>
         </div>
-
-        <div class="grid-2">
-          <!-- FLUX 1 : ACTUALITÉS -->
-          <article class="feed-panel" id="feed-news" data-feed="https://rss.app/feeds/thHysBFn2LEKoOoE.xml" data-max="5">
-            <div class="card-meta">
-              <span class="tag tag-accent">Flux d'actualités</span>
-              <span class="mono">RSS.app</span>
-            </div>
-            <h3>Failles dans les langages, compilateurs, runtimes et SDK</h3>
-            <p class="card-text" style="margin-bottom: 0.75rem;">
-              Recherche automatique sur les mots-clés <em>programming language, compiler, runtime, interpreter, SDK</em> combinés à <em>CVE, vulnerability, exploit, RCE</em>. Je trie ensuite les articles pertinents.
-            </p>
-            <span class="feed-status">Capture du 23/11/2026 · les articles se mettent à jour automatiquement si le flux est joignable.</span>
+        <div class="grid-3">
+          <article class="feed-panel">
+            <h3>CERT-FR · ANSSI</h3>
+            <p>Les alertes urgentes et les avis de sécurité officiels.</p>
+            <span class="feed-status">Ma sélection du 13/12/2026</span>
             <ul class="feed-list">
               <li class="feed-item">
-                <a href="https://www.neoteo.com/fr/php-les-versions-rapportees-pour-les-correctifs-de-novembre" target="_blank" rel="noopener">Mise à jour de sécurité PHP : versions de novembre 2026</a><span class="feed-flag">PHP</span>
-                <span class="feed-meta">NeoTeo · 19/11/2026</span>
+                <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722/" target="_blank" rel="noopener">Vulnérabilité dans Microsoft Windows</a>
+                <span class="feed-meta"><time datetime="2026-12-11">11/12/2026</time><span class="feed-flag">Avis</span></span>
               </li>
               <li class="feed-item">
-                <a href="https://www.orcarouter.ai/fr/blog/2025-12-01-mcp-typescript-sdk-dns" target="_blank" rel="noopener">La protection contre le rebinding DNS était désactivée par défaut dans le SDK TypeScript MCP</a>
-                <span class="feed-meta">OrcaRouter · 18/11/2026</span>
+                <a href="https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/" target="_blank" rel="noopener">Failles dans Microsoft .NET et Windows IIS</a>
+                <span class="feed-meta"><time datetime="2026-12-09">09/12/2026</time><span class="feed-flag">Alerte</span></span>
               </li>
               <li class="feed-item">
-                <a href="https://fr.tradingview.com/news/cointelegraph:0819656d5094b:0-php-flaw-draws-millions-of-exploit-attempts-cloudflare-ceo-warns/" target="_blank" rel="noopener">PHP flaw draws millions of exploit attempts, Cloudflare CEO warns</a><span class="feed-flag">PHP</span>
-                <span class="feed-meta">TradingView · 22/10/2026</span>
+                <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1699/" target="_blank" rel="noopener">Mises à jour de sécurité de Microsoft .NET</a>
+                <span class="feed-meta"><time datetime="2026-12-09">09/12/2026</time><span class="feed-flag">Avis</span></span>
               </li>
               <li class="feed-item">
-                <a href="https://pasqualepillitteri.it/fr/news/23714/cve-2026-89111-sap-cloud-sdk-python-faille-cvss-10" target="_blank" rel="noopener">CVE-2026-89111, faille CVSS 10 du SDK Python de SAP, corrigée en août</a><span class="feed-flag">Python</span>
-                <span class="feed-meta">Pasquale Pillitteri · 14/10/2026</span>
+                <a href="https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-016/" target="_blank" rel="noopener">Vulnérabilité dans Oracle Java SE</a>
+                <span class="feed-meta"><time datetime="2026-11-18">18/11/2026</time><span class="feed-flag">Alerte</span></span>
+              </li>
+              <li class="feed-item">
+                <a href="https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-014/" target="_blank" rel="noopener">Plusieurs vulnérabilités dans PHP (PHP2Shell)</a>
+                <span class="feed-meta"><time datetime="2026-10-21">21/10/2026</time><span class="feed-flag">Alerte</span></span>
               </li>
             </ul>
-            <a href="https://rss.app/feeds/thHysBFn2LEKoOoE.xml" class="btn btn-outline" target="_blank" rel="noopener">Ouvrir le flux RSS ↗</a>
+            <div class="resource-links">
+              <a class="btn btn-outline" data-feed="Alerte" href="https://www.cert.ssi.gouv.fr/alerte/feed/" target="_blank" rel="noopener">Alertes RSS →</a>
+              <a class="btn btn-outline" data-feed="Avis" href="https://www.cert.ssi.gouv.fr/avis/feed/" target="_blank" rel="noopener">Avis RSS →</a>
+            </div>
           </article>
-
-          <!-- FLUX 2 : CERT-FR (OFFICIEL) -->
-          <article class="feed-panel" id="feed-cert" data-feed="https://rss.app/feeds/RxDvFGJRP4tc3i6c.xml" data-max="5">
-            <div class="card-meta">
-              <span class="tag tag-slam">Source officielle</span>
-              <span class="mono">CERT-FR · ANSSI</span>
-            </div>
-            <h3>Avis de sécurité du CERT-FR</h3>
-            <p class="card-text" style="margin-bottom: 0.75rem;">
-              Avis officiels du centre gouvernemental de veille, d'alerte et de réponse aux attaques informatiques, qui recensent les vulnérabilités des logiciels et frameworks et leurs correctifs.
-            </p>
-            <span class="feed-status">Capture du 23/11/2026 · les avis se mettent à jour automatiquement si le flux est joignable.</span>
+          <article class="feed-panel">
+            <h3>The Hacker News</h3>
+            <p>L’actualité internationale et les premiers retours sur les incidents.</p>
+            <span class="feed-status">Ma sélection du 13/12/2026</span>
             <ul class="feed-list">
               <li class="feed-item">
-                <a href="https://www.cert.ssi.gouv.fr/avis/CERTFR-2026-AVI-1601/" target="_blank" rel="noopener">Vulnérabilité dans Laravel</a><span class="feed-flag">Laravel</span>
-                <span class="feed-meta">CERT-FR · CERTFR-2026-AVI-1601 · 23/11/2026</span>
+                <a href="https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html" target="_blank" rel="noopener">IIS2Bleed et NemesIIS touchent les serveurs Microsoft IIS</a>
+                <span class="feed-meta"><time datetime="2026-12-11">11/12/2026</time></span>
               </li>
               <li class="feed-item">
-                <a href="https://www.cert.ssi.gouv.fr/avis/CERTFR-2026-AVI-1580/" target="_blank" rel="noopener">Multiples vulnérabilités dans PHP</a><span class="feed-flag">PHP</span>
-                <span class="feed-meta">CERT-FR · CERTFR-2026-AVI-1580 · 19/11/2026</span>
+                <a href="https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html" target="_blank" rel="noopener">Microsoft publie un correctif d’urgence pour IIS</a>
+                <span class="feed-meta"><time datetime="2026-12-11">11/12/2026</time></span>
               </li>
               <li class="feed-item">
-                <a href="https://www.cert.ssi.gouv.fr/avis/CERTFR-2026-AVI-1571/" target="_blank" rel="noopener">Multiples vulnérabilités dans Laravel</a><span class="feed-flag">Laravel</span>
-                <span class="feed-meta">CERT-FR · CERTFR-2026-AVI-1571 · 18/11/2026</span>
+                <a href="https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html" target="_blank" rel="noopener">NemesIIS concerne déjà plus de 2 200 serveurs</a>
+                <span class="feed-meta"><time datetime="2026-12-10">10/12/2026</time></span>
               </li>
               <li class="feed-item">
-                <a href="https://www.cert.ssi.gouv.fr/avis/CERTFR-2026-AVI-1606/" target="_blank" rel="noopener">Multiples vulnérabilités dans MongoDB</a>
-                <span class="feed-meta">CERT-FR · CERTFR-2026-AVI-1606 · 19/11/2026</span>
-              </li>
-              <li class="feed-item">
-                <a href="https://www.cert.ssi.gouv.fr/avis/CERTFR-2026-AVI-1574/" target="_blank" rel="noopener">Multiples vulnérabilités dans WordPress</a>
-                <span class="feed-meta">CERT-FR · CERTFR-2026-AVI-1574 · 18/11/2026</span>
+                <a href="https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html" target="_blank" rel="noopener">NemesIIS, des tentatives signalées quelques heures après la publication</a>
+                <span class="feed-meta"><time datetime="2026-12-09">09/12/2026</time></span>
               </li>
             </ul>
-            <a href="https://rss.app/feeds/RxDvFGJRP4tc3i6c.xml" class="btn btn-outline" target="_blank" rel="noopener">Ouvrir le flux RSS ↗</a>
-            <a href="https://www.cert.ssi.gouv.fr/avis/" class="btn btn-outline" target="_blank" rel="noopener">Site du CERT-FR ↗</a>
+            <div class="resource-links">
+              <a class="btn btn-outline" data-feed="" href="https://feeds.feedburner.com/TheHackersNews" target="_blank" rel="noopener">Ouvrir le flux RSS →</a>
+            </div>
+          </article>
+          <article class="feed-panel">
+            <h3>Google Actualités filtré</h3>
+            <p>Les articles des 30 derniers jours sur les agents IA et les failles RCE.</p>
+            <span class="feed-status">Ma sélection du 13/12/2026</span>
+            <ul class="feed-list">
+              <li class="feed-item">
+                <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE1MNzN4eTh3VDdJbU5WanRUX0F4UE1hZzB2TW9NZjBDanR2VUg2Q24wTVo1M1FFOEFIdEV1MWJJWWh0TmxwbEhoYk04TWd5NFhESmo2SzJLZ01GMTZQUG4waF9KYzJJZXZnc0VWSENnRVVNSWFCdHdEeFN2alJDdw?oc=5" target="_blank" rel="noopener">NemesIIS et IIS2Bleed (CVE-2026-145705) · Cisco Talos</a>
+                <span class="feed-meta"><time datetime="2026-12-10">10/12/2026</time></span>
+              </li>
+              <li class="feed-item">
+                <a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxOQzNFMXNrZFZSN2NuMVUzR3dVU0RHZ2V0R1IzOElCNEpGUE83c3ZJSVAydFF6ckZwRnFuUXVPUFNhX3hIWGFaQzdUeVlLUEJ4Y3MtRUF6ZVF0WldvQjU0THRwcktBVWZpVVU1YUpFUFVPNGhvZGRtX0NnWjE1Z1c4RWViZE12RFptQWNnS3ltazZXeFM2?oc=5" target="_blank" rel="noopener">Protéger les serveurs IIS et ASP.NET face à NemesIIS · Akamai</a>
+                <span class="feed-meta"><time datetime="2026-12-08">08/12/2026</time></span>
+              </li>
+              <li class="feed-item">
+                <a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxPaDBsc3dzMmZLOHlIU1VIbDdmdlF5bkFYMmVoV1hEZ2xGMmpGWjQzcHRmZEhlYTJfbTFJM0gtSno4dHpNWnF1bGltdVRVV1Zmak15Qy0xZ2dqSkxzX0FTWS1UdXNXeV94eVBaTXo0SDJxM3hmZUNuMGhXS2pVSlU3UFp2T3RWVjRIQlJlMjY0RXIxd9IBlwFBVV95cUxPYkRKd3JiQ2I5N3N3c3d3dEZCOXZJR3RVMjduVjRPcmJyakFnNDRiRnZPOUxZeWpMMnlLc19IMGljYTByOEh3RmNteFlYMEpUdU1FeVA5czVtcTJVajNZS1VqQzZJR0swU25rUUdYVVR3MkZfVll1cWJRVHRZcUVLQ0lZaGlLU0t2Z2ZMbHdLUnlCZEptOEZZ?oc=5" target="_blank" rel="noopener">Les suites de PHP2Shell · SecurityWeek</a>
+                <span class="feed-meta"><time datetime="2026-11-23">23/11/2026</time></span>
+              </li>
+              <li class="feed-item">
+                <a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIVE54WHdkdmRpak54Qy1zbWZCZE4yYVZkeTVJemJtckdmZEo4ajJSX005SFFRSXpXM2oyZlI1aUI3YWFkSHh1OHpNbzZRSEtYVXhJRGZlckg4RUhiTGdsWXN3?oc=5" target="_blank" rel="noopener">Java4Shell, une faille découverte avec l’aide de l’IA · The Record</a>
+                <span class="feed-meta"><time datetime="2026-11-17">17/11/2026</time></span>
+              </li>
+            </ul>
+            <div class="resource-links">
+              <a class="btn btn-outline" data-feed="" href="https://news.google.com/rss/search?q=(CVE%20OR%20vulnerability%20OR%20RCE)%20AND%20(%22AI%20agent%22%20OR%20%22agentic%22%20OR%20%22AI-discovered%22%20OR%20%22PHP2Shell%22%20OR%20%22Java4Shell%22%20OR%20%22NemesIIS%22)%20when:30d&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" target="_blank" rel="noopener">Ouvrir le flux RSS →</a>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- MÉTHODE -->
+    <div class="ornament-divider" aria-hidden="true"></div>
     <section class="section">
       <div class="container">
         <div class="section-header">
+          <h2 class="section-title"><span class="section-index">03 // </span>Mon avis trimestriel (09/2026 au 12/2026)</h2>
+        </div>
+        <div class="synthesis-banner quarterly">
           <div>
-            <span class="section-index">03 // Méthode de veille</span>
-            <h2 class="section-title">Collecter, trier, exploiter</h2>
+            <h3 class="card-title">Un record de publications</h3>
+            <p>Ce qui m’a frappé cet automne, c’est le rythme des découvertes. En novembre 2026, 17 240 fiches CVE ont été publiées, contre 4 302 en janvier. C’est un record dans les relevés de CVE Tracker. Du 1er au 13 décembre, on en compte déjà 10 192.</p>
+            <p>L’automatisation et les agents IA accélèrent certaines recherches. Le graphique mesure les publications, qui peuvent arriver plusieurs semaines après la découverte. Pour comprendre la part de l’IA, je reviens donc sur trois cas précis.</p>
           </div>
+          <figure>
+            <img src="image/boom-cve-2026.png" alt="Nombre mensuel de CVE publiées de janvier à novembre 2026, en hausse de 4 302 à 17 240">
+            <figcaption class="mono">Mois complets de 2026 · <a href="https://cve.0xosprey.com/" target="_blank" rel="noopener">Source : cve.0xosprey.com</a></figcaption>
+          </figure>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-body">
+              <h3 class="card-title">PHP2Shell</h3>
+              <p>Découverte en août 2026. Correctif et publication le 21 octobre 2026.</p>
+              <p class="mono cve-id">CVE-2026-109618 et CVE-2026-109619</p>
+              <p>9.8 / 10 (CVSS 3.1) · 9.2 / 10 (CVSS 4.0)<br><strong>Critique</strong></p>
+              <p class="note">[À compléter : mon avis personnel sur PHP2Shell, son impact sur l'écosystème PHP/Laravel et le rôle de l'IA dans sa découverte.]</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-body">
+              <h3 class="card-title">Java4Shell</h3>
+              <p>Publication le 17 novembre 2026.</p>
+              <p class="mono cve-id">CVE-2026-114938</p>
+              <p>9.2 / 10 (CVSS 4.0 chercheurs) · 8.1 / 10 (CVSS 3.1 Oracle)</p>
+              <p class="note">[À compléter : mon avis personnel sur Java4Shell, ses conditions d'exploitation matérielles AVX-512 et les leçons à retenir pour les serveurs Java.]</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-body">
+              <h3 class="card-title">NemesIIS</h3>
+              <p>Correctif Microsoft le 8 décembre 2026. Exploitation active dès le 9 décembre 2026.</p>
+              <p class="mono cve-id">CVE-2026-142748</p>
+              <p>9.8 / 10 (CVSS 3.1)<br><strong>Critique</strong></p>
+              <p class="note">[À compléter : mon avis personnel sur NemesIIS, la rapidité d'exploitation post-correctif sur IIS / ASP.NET et l'accélération liée à l'IA.]</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="ornament-divider" aria-hidden="true"></div>
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title"><span class="section-index">04 // </span>Ma méthode de veille</h2>
         </div>
         <div class="grid-3">
           <div class="skill-box">
-            <h3><span>Collecte par flux RSS</span> <span class="mono">PULL</span></h3>
-            <p class="card-text" style="margin-bottom: 0;">Deux flux RSS : un flux d'actualités sur les failles des langages et SDK, et le flux officiel des avis du CERT-FR. Je les consulte régulièrement.</p>
+            <h3>Repérer les alertes</h3>
+            <p>Je commence par les alertes et les avis du CERT-FR pour retrouver les logiciels concernés, la référence CVE et la date du correctif.</p>
           </div>
           <div class="skill-box">
-            <h3><span>Tri et validation</span> <span class="mono">TRI</span></h3>
-            <p class="card-text" style="margin-bottom: 0;">Je garde les informations qui concernent mes technologies (PHP, Laravel, Python, Java, JavaScript) et je privilégie la source officielle pour vérifier les faits.</p>
+            <h3>Croiser les sources</h3>
+            <p>Je compare les articles de The Hacker News avec ceux que remonte ma recherche Google Actualités. Je vérifie qui a signalé les faits et à quelle date.</p>
           </div>
           <div class="skill-box">
-            <h3><span>Partage et échange</span> <span class="mono">ÉCHANGE</span></h3>
-            <p class="card-text" style="margin-bottom: 0;">J'en discute avec mon groupe d'amis, ce qui m'aide à mieux comprendre les failles et à retenir ce que j'ai lu.</p>
+            <h3>Faire le point chaque trimestre</h3>
+            <p>Je reprends la chronologie de chaque cas et les scores publiés. Dans mon bilan, je note ce que je retiens pour mes projets et les questions qui restent ouvertes sur le rôle de l’IA.</p>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <hr class="archive-divider">
-
-    <!-- MÉTHODOLOGIE DE VEILLE -->
-    <section class="section">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <span class="section-index">04 // Ancien dispositif de collecte</span>
-            <h2 class="section-title">Outils de veille initiaux (Méthodes Push &amp; Pull)</h2>
-          </div>
-          <span class="tag tag-slam">Période : 2025 – 2026</span>
-        </div>
-
-        <div class="grid-3">
-          <div class="skill-box">
-            <h3><span>Agrégation RSS (Feedly)</span> <span class="mono">PULL</span></h3>
-            <p class="card-text" style="margin-bottom: 0;">
-              Centralisation quotidienne des flux RSS officiels des frameworks (Blog officiel Vue.js, React Blog, Svelte) et des plateformes d'ingénierie logicielle (Dev.to, MDN Web Docs).
-            </p>
-          </div>
-          <div class="skill-box">
-            <h3><span>Alertes automatisées</span> <span class="mono">PUSH</span></h3>
-            <p class="card-text" style="margin-bottom: 0;">
-              Configuration de notifications via <strong>Google Alerts</strong> sur les mots-clés ciblés : <em>"Server-Side Rendering"</em>, <em>"React Server Components"</em>, <em>"Vue 3"</em> et <em>"Authentification Web"</em>.
-            </p>
-          </div>
-          <div class="skill-box">
-            <h3><span>Sélection & Analyse SLAM</span> <span class="mono">TRI</span></h3>
-            <p class="card-text" style="margin-bottom: 0;">
-              Évaluation de chaque ressource selon son impact concret sur la performance applicative, la maintenabilité du code et la sécurité des utilisateurs finaux.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-
-    <!-- AXES DE VEILLE -->
-    <section class="section">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <span class="section-index">05 // Anciens sujets de veille (conservés)</span>
-            <h2 class="section-title">Mes deux premiers sujets de veille technologique</h2>
-          </div>
-        </div>
-
-        <div class="grid-2">
-          <!-- SUJET 1 : FRAMEWORKS JAVASCRIPT -->
-          <article class="card">
-            <div class="card-media">
-              <img src="image/front%20end.png" alt="Illustration des Frameworks JavaScript modernes">
-            </div>
-            <div class="card-body">
-              <div class="card-meta">
-                <span class="tag tag-slam">Thématique 01 · Front-End & Architecture</span>
-                <span class="mono">2025 – 2026</span>
-              </div>
-              <h3 class="card-title">Les Frameworks JavaScript & le rendu hybride (SSR / SSG)</h3>
-              <p class="card-text">
-                Ce sujet est déterminant pour la performance, le référencement (SEO) et la qualité des applications Web modernes que je serai amené à concevoir en tant que développeur SLAM.
-              </p>
-              <ul class="feature-list">
-                <li><strong>Justification</strong> : Essentiel pour suivre les architectures performantes (SSR, SSG) et l'évolution de la qualité du code.</li>
-                <li><strong>Applications pratiques</strong> : Analyse des gains de performance de <em>React Server Components</em> et de l'approche « compiler » de <em>Svelte</em>.</li>
-                <li><strong>Outils utilisés</strong> : Flux RSS via Feedly, dispositif de notification via Google Alerts.</li>
-              </ul>
-
-              <h4 style="font-size: 1rem; margin: 0.75rem 0 0.65rem; border-top: 1px solid var(--border-light); padding-top: 1rem;">
-                Dernières ressources collectées :
-              </h4>
-              <ul class="feature-list">
-                <li>
-                  <strong>Actualité — Vue 3.5 est disponible :</strong> Cette version apporte des optimisations majeures sur le système de réactivité (-56 % d'utilisation mémoire), le rendu des templates et le Tree-Shaking.
-                  <br><a href="https://blog.vuejs.org/" target="_blank" rel="noopener" class="mono" style="color: var(--accent);">→ Source : Blog officiel Vue.js</a>
-                </li>
-                <li>
-                  <strong>Documentation conceptuelle — SSR vs CSR :</strong> Guide détaillé comparant les avantages en SEO et temps de chargement initial du <em>Server-Side Rendering (SSR)</em> par rapport au <em>Client-Side Rendering (CSR)</em>.
-                  <br><a href="https://dev.to/t/ssr" target="_blank" rel="noopener" class="mono" style="color: var(--accent);">→ Source : Articles Dev.to sur le SSR</a>
-                </li>
-              </ul>
-
-              <div class="tech-stack">
-                <span class="tag">JavaScript</span>
-                <span class="tag">Vue.js 3.5</span>
-                <span class="tag">React / Svelte</span>
-                <span class="tag">SSR & SSG</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- SUJET 2 : SÉCURITÉ & AUTHENTIFICATION -->
-          <article class="card">
-            <div class="card-media">
-              <img src="image/authentification.png" alt="Illustration Authentification et Sécurité Cloud">
-            </div>
-            <div class="card-body">
-              <div class="card-meta">
-                <span class="tag tag-accent">Thématique 02 · Cybersécurité Applicative</span>
-                <span class="mono">2025 – 2026</span>
-              </div>
-              <h3 class="card-title">Sécurisation des accès & Authentification Web moderne</h3>
-              <p class="card-text">
-                En complément de l'architecture Front-End, toute application métier SLAM doit garantir l'intégrité des sessions, la protection des mots de passe et le contrôle strict des habilitations.
-              </p>
-              <ul class="feature-list">
-                <li><strong>Justification</strong> : La compromission des identifiants reste l'une des premières causes de vulnérabilité des applications Web (Top 10 OWASP).</li>
-                <li><strong>Applications pratiques</strong> : Bonnes pratiques de hachage côté serveur (Argon2id / Bcrypt en PHP), gestion sécurisée des jetons de session, authentification multifacteur (MFA) et essor des <em>Passkeys (WebAuthn)</em>.</li>
-                <li><strong>Lien avec le référentiel SLAM</strong> : Sécurisation des données et respect des obligations du RGPD.</li>
-              </ul>
-
-              <h4 style="font-size: 1rem; margin: 0.75rem 0 0.65rem; border-top: 1px solid var(--border-light); padding-top: 1rem;">
-                Points de vigilance étudiés :
-              </h4>
-              <ul class="feature-list">
-                <li>
-                  <strong>Recommandations CNIL & ANSSI :</strong> Politiques de robustesse des mots de passe, stockage sécurisé et double facteur d'authentification.
-                  <br><a href="https://www.cnil.fr/fr/mots-de-passe-une-nouvelle-recommandation-pour-maitriser-sa-securite" target="_blank" rel="noopener" class="mono" style="color: var(--accent);">→ Source : Recommandations CNIL</a>
-                </li>
-                <li>
-                  <strong>Standard OWASP Authentication Cheat Sheet :</strong> Guide technique de référence pour protéger les formulaires de connexion contre le brute-force et le vol de session.
-                  <br><a href="https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html" target="_blank" rel="noopener" class="mono" style="color: var(--accent);">→ Source : OWASP Cheat Sheet Series</a>
-                </li>
-              </ul>
-
-              <div class="tech-stack">
-                <span class="tag">Authentification</span>
-                <span class="tag">OWASP / ANSSI</span>
-                <span class="tag">RGPD</span>
-                <span class="tag">Sécurité Back-End</span>
-              </div>
-            </div>
-          </article>
         </div>
       </div>
     </section>
@@ -336,74 +224,99 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>
-        <p class="mono">© 2025–2026 Jean-Paul SU XU — Portfolio BTS SIO Option SLAM</p>
-      </div>
+      <p class="mono">© 2025–2026 Jean-Paul SU XU | BTS SIO option SLAM</p>
       <ul class="footer-links">
-        <li><a href="index.html">Profil</a></li>
-        <li><a href="fichier%20a%20telecharger/CV%20Jean-Paul%20SU%20XU%20(1).pdf" target="_blank">CV (PDF)</a></li>
-        <li><a href="fichier%20a%20telecharger/tableau%20de%20synthese%20des%20competence.pdf" target="_blank">Tableau de synthèse</a></li>
+        <li><a href="fichier%20a%20telecharger/CV%20de%20Jean-Paul%20SuXu.pdf" target="_blank" rel="noopener">CV (PDF)</a></li>
+        <li><a href="fichier%20a%20telecharger/Tableau%20de%20synth%C3%A8se%20E5.pdf" target="_blank" rel="noopener">Tableau de synthèse E5 (PDF)</a></li>
+        <li><a href="mailto:jeanpaulsuxu@gmail.com">Me contacter</a></li>
         <li><a href="mention%20legal.html">Mentions légales</a></li>
       </ul>
     </div>
   </footer>
-
-
   <script>
-  /* Mise à jour automatique des flux RSS (si le navigateur peut les joindre).
-     Sinon, la capture du 23/11/2026 ci-dessus reste affichée. */
-  (function () {
-    var MY_TECH = [[/laravel/i, 'Laravel'], [/php/i, 'PHP'], [/python/i, 'Python'], [/javascript|node\.js|typescript/i, 'JavaScript'], [/\bjava\b/i, 'Java'], [/mysql/i, 'MySQL']];
-    function flag(title) {
-      for (var i = 0; i < MY_TECH.length; i++) if (MY_TECH[i][0].test(title)) return MY_TECH[i][1];
-      return '';
+    function readXml(text) {
+      const xml = new DOMParser().parseFromString(text, 'application/xml');
+      return Array.from(xml.querySelectorAll('item'), item => ({
+        title: item.querySelector('title')?.textContent,
+        link: item.querySelector('link')?.textContent,
+        pubDate: item.querySelector('pubDate')?.textContent
+      }));
     }
-    function fmt(d) {
-      var dt = new Date(d);
-      return isNaN(dt) ? '' : dt.toLocaleDateString('fr-FR');
+
+    async function loadFeed(source) {
+      const url = source.href;
+      const proxy = 'https://api.rss2json.com/v1/api.json?rss_url=' + encodeURIComponent(url);
+      for (const endpoint of [url, proxy]) {
+        try {
+          const response = await fetch(endpoint, {signal: AbortSignal.timeout(8000)});
+          if (!response.ok) continue;
+          const items = endpoint === url ? readXml(await response.text()) : (await response.json()).items;
+          const valid = items.filter(item => item.title?.trim() && /^https?:\/\//i.test(item.link?.trim()));
+          if (valid.length) {
+            return valid.map(item => ({
+              title: item.title.trim().replace(/\u2014/g, ' | '),
+              link: item.link.trim(),
+              type: source.dataset.feed,
+              date: Date.parse(item.pubDate) || 0
+            })).sort((a, b) => b.date - a.date);
+          }
+        } catch {
+          // Un flux indisponible ne doit pas bloquer les autres sources.
+        }
+      }
+      return [];
     }
-    function esc(s) {
-      return String(s).replace(/[&<>"]/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; });
+
+    function article(item) {
+      const row = document.createElement('li');
+      row.className = 'feed-item';
+      const link = document.createElement('a');
+      link.href = item.link;
+      link.target = '_blank';
+      link.rel = 'noopener';
+      link.textContent = item.title;
+      const meta = document.createElement('span');
+      meta.className = 'feed-meta';
+      if (item.date) meta.textContent = new Date(item.date).toLocaleDateString('fr-FR');
+      if (item.type) {
+        const badge = document.createElement('span');
+        badge.className = 'feed-flag';
+        badge.textContent = item.type;
+        meta.append(badge);
+      }
+      row.append(link, meta);
+      return row;
     }
-    function render(panel, items, label) {
-      var list = panel.querySelector('.feed-list');
-      var max = parseInt(panel.getAttribute('data-max'), 10) || 5;
-      var html = '';
-      items.slice(0, max).forEach(function (it) {
-        if (!/^https?:/i.test(it.link)) return;
-        var f = flag(it.title);
-        html += '<li class="feed-item"><a href="' + esc(it.link) + '" target="_blank" rel="noopener">' + esc(it.title) + '</a>' +
-          (f ? '<span class="feed-flag">' + f + '</span>' : '') +
-          '<span class="feed-meta">' + esc(it.source) + (it.date ? ' · ' + it.date : '') + '</span></li>';
+
+    async function refreshPanel(panel) {
+      const sources = Array.from(panel.querySelectorAll('a[data-feed]'));
+      const feeds = await Promise.all(sources.map(loadFeed));
+      if (feeds.every(feed => !feed.length)) return;
+
+      // Réserver deux places à chaque flux du CERT-FR, même lors d'une journée riche en avis.
+      const limit = sources.length === 2 ? 2 : 4;
+      const items = feeds.flatMap((feed, index) => {
+        if (feed.length) return feed.slice(0, limit);
+        const type = sources[index].dataset.feed;
+        return Array.from(panel.querySelectorAll('.feed-item'))
+          .filter(row => row.querySelector('.feed-flag')?.textContent === type)
+          .map(row => ({
+            title: row.querySelector('a').textContent,
+            link: row.querySelector('a').href,
+            type,
+            date: Date.parse(row.querySelector('time').dateTime)
+          })).slice(0, limit);
       });
-      if (!html) return false;
-      list.innerHTML = html;
-      panel.querySelector('.feed-status').textContent = label;
-      return true;
+      items.sort((a, b) => b.date - a.date);
+      panel.querySelector('.feed-list').replaceChildren(...items.map(article));
+      panel.querySelector('.feed-status').textContent = feeds.every(feed => feed.length)
+        ? 'Flux consulté le ' + new Date().toLocaleDateString('fr-FR')
+        : 'Flux partiel · sélection complétée par mes lectures';
     }
-    function viaXml(url) {
-      return fetch(url).then(function (r) { if (!r.ok) throw 0; return r.text(); }).then(function (t) {
-        var xml = new DOMParser().parseFromString(t, 'text/xml');
-        return Array.prototype.map.call(xml.querySelectorAll('item'), function (n) {
-          var g = function (k) { var e = n.querySelector(k); return e ? e.textContent.trim() : ''; };
-          return { title: g('title').replace(/ - CERT-FR$/, ''), link: g('link'), source: g('creator') || 'Flux RSS', date: fmt(g('pubDate')) };
-        });
-      });
-    }
-    function viaJson(url) {
-      return fetch('https://api.rss2json.com/v1/api.json?rss_url=' + encodeURIComponent(url)).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (j) {
-        if (!j.items) throw 0;
-        return j.items.map(function (i) { return { title: i.title.replace(/ - CERT-FR$/, ''), link: i.link, source: i.author || 'Flux RSS', date: fmt(i.pubDate) }; });
-      });
-    }
-    document.querySelectorAll('.feed-panel[data-feed]').forEach(function (panel) {
-      var url = panel.getAttribute('data-feed');
-      viaXml(url).catch(function () { return viaJson(url); }).then(function (items) {
-        render(panel, items, 'Flux en direct · consulté le ' + new Date().toLocaleDateString('fr-FR'));
-      }).catch(function () {});
-    });
-  })();
+
+    document.querySelectorAll('.feed-panel').forEach(refreshPanel);
   </script>
 
+  <button type="button" class="back-top" aria-label="Retour en haut" hidden><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 11l7-7 7 7 M12 4v16"/></svg></button>
 </body>
 </html>
