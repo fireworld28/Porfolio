@@ -35,11 +35,13 @@ Les pages utilisent du HTML, du CSS et du JavaScript natif. Aucun paquet à inst
 - Dans `veille.js`, la fonction `filtrerAnalyses` se déclenche quand le champ de recherche change. Elle compare la saisie au texte de chaque en-tête en minuscules. Elle masque les fiches qui ne correspondent pas avec `hidden`. Essayer « 109619 », puis « Java », puis effacer la saisie.
 - Pour ajouter une analyse, dupliquer un bloc `<article class="analyse">` dans `veille_technologique.html`, puis mettre à jour le nom, les liens CVE, la date, le score, le paragraphe et les sources. La recherche inclut automatiquement cette fiche.
 
+Sur les pages intérieures, le fond doré de `.page-title` s’adapte à la longueur du titre. Un trait sous chaque en-tête de section sépare le titre du contenu. Sur l’accueil, le nom reste en clair à côté du portrait.
+
 ## L’arbre au défilement
 
 La couleur du fond reste la même sur toutes les pages. Le tronc longe la marge gauche. La variable CSS `--axe` aligne le trait vertical, le bourgeon et les trois anneaux. Sur l’accueil, les deux rameaux de `image/feuillage.svg` se dessinent autour du portrait.
 
-Dans `arbre.js`, chaque motif est un dessin SVG. Les traits partent du tronc vers la droite. Un masque CSS en dégradé les rend de plus en plus transparents. Le second masque atténue les traits près des paragraphes. Le motif reste attaché à sa rubrique. Il suit donc le défilement normal de la page. L’accueil court montre la cime. Les pages qui ont deux ou trois rubriques prolongent l’arbre vers le bas.
+Dans `arbre.js`, chaque motif est un dessin SVG. Le centre de l’emblème et celui de l’anneau sont au même endroit. Le premier trait part du bord droit du cercle, à mi-hauteur. Le CSS recalcule ce point quand le diamètre de l’anneau change sur mobile. Un masque CSS en dégradé les rend de plus en plus transparents. Le second masque atténue les traits près des paragraphes. Le motif reste attaché à sa rubrique. Il suit donc le défilement normal de la page. L’accueil court montre la cime. Les pages qui ont deux ou trois rubriques prolongent l’arbre vers le bas.
 
 1. Les branches encadrent [Limbus Company](https://steamcdn-a.akamaihd.net/steam/apps/1973530/logo.png).
 2. Les volutes du tronc entourent [Library of Ruina](https://steamcdn-a.akamaihd.net/steam/apps/1256670/library_600x900.jpg).
@@ -47,15 +49,15 @@ Dans `arbre.js`, chaque motif est un dessin SVG. Les traits partent du tronc ver
 
 Les emblèmes viennent des visuels Steam de Project Moon et restent la propriété de leurs titulaires. Les fichiers sont dans `image/`. Les anneaux et le dessin de l’arbre s’inspirent du clip *City Boy* de Mili.
 
-Le CSS trace les branches principales à l’ouverture. Pour les ramifications et les motifs suivants, la fonction `tracerArbre` mesure la distance parcourue en pixels. Elle divise cette distance par 460 et limite le résultat entre 0 et 1. Par exemple, après 230 pixels, la moitié du trait est visible. Pour ralentir le dessin, il suffit d’augmenter 460. La hauteur totale de la page sert uniquement à la barre de lecture dans `navigation.js`.
+Les anneaux et les branches principales sont visibles dès l’ouverture. Seuls les détails s’animent. Pour dessiner les jeunes pousses, la fonction `tracerArbre` mesure la distance parcourue en pixels. Elle divise cette distance par 460 et limite le résultat entre 0 et 1. Par exemple, après 230 pixels, la moitié du trait est visible. Pour ralentir le dessin, il suffit d’augmenter 460. La hauteur totale de la page sert uniquement à la barre de lecture dans `navigation.js`.
 
-Chaque trait a une longueur normalisée à 1 avec `pathLength`. La propriété CSS `stroke-dashoffset` passe de 1 à 0 pour dévoiler le trait. Si le visiteur a choisi de réduire les animations, tous les motifs s’affichent directement. Le menu et la lecture du contenu restent accessibles sans JavaScript.
+Les traits animés (classes `.pousse` et `.fin`) ont une longueur normalisée à 1 avec `pathLength`. La propriété CSS `stroke-dashoffset` passe de 1 à 0 pour dévoiler le trait. Si le visiteur a choisi de réduire les animations, tous les motifs s’affichent directement. Le menu et la lecture du contenu restent accessibles sans JavaScript.
 
 ## Publication sur GitHub Pages
 
-Les adresses des feuilles de style et des scripts se terminent par `?v=6`. Ce numéro permet au navigateur de distinguer les fichiers de cette version des anciens fichiers en cache. Les noms des fichiers sur le disque restent inchangés. Pour la prochaine mise à jour des styles, remplacer cette valeur dans les pages HTML par un numéro supérieur. Les liens des fiches de projet commencent par `../` car elles se trouvent dans un sous-dossier.
+Les adresses des feuilles de style et des scripts se terminent par `?v=7`. Ce numéro permet au navigateur de distinguer les fichiers de cette version des anciens fichiers en cache. Les noms des fichiers sur le disque restent inchangés. Pour la prochaine mise à jour des styles, remplacer cette valeur dans les pages HTML par un numéro supérieur. Les liens des fiches de projet commencent par `../` car elles se trouvent dans un sous-dossier.
 
-Avant d’insérer les dessins, `arbre.js` vérifie la présence de `--axe`. Si le navigateur reçoit une feuille de style incompatible, le texte reste en place. Par défaut, les SVG décoratifs ont une taille nulle que le CSS remplace.
+Avant d’insérer les dessins, `arbre.js` vérifie la présence de `--diametre-arbre`. Si le navigateur reçoit une feuille de style incompatible, le texte reste en place.
 
 ## Veille et mises à jour
 
