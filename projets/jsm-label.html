@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Tableau de bord JSM Label | Jean-Paul SU XU</title>
   <link rel="stylesheet" href="../style.css">
-  <script src="../animations.js" defer></script>
+  <script src="../arbre.js" defer></script>
+  <script src="../navigation.js" defer></script>
 </head>
 <body>
 
@@ -13,7 +14,6 @@
     <div class="reading-progress" aria-hidden="true"></div>
     <div class="nav-container">
       <a href="../index.html" class="brand">
-        <span class="brand-badge">BTS SIO · SLAM</span>
         <span>Jean-Paul SU XU</span>
       </a>
       <button type="button" class="menu-toggle" aria-label="Menu de navigation" aria-expanded="false" aria-controls="navigation" hidden>
@@ -21,7 +21,7 @@
       </button>
       <nav id="navigation" aria-label="Navigation principale">
         <ul class="nav-links">
-          <li><a href="../index.html">Profil</a></li>
+          <li><a href="../index.html">Accueil</a></li>
           <li><a href="../formation.html">Formation et E5</a></li>
           <li><a href="../experience.html">Expérience</a></li>
           <li><a href="../projet.html" class="active" aria-current="location">Projets</a></li>
@@ -36,15 +36,13 @@
     <section class="page-hero">
       <div class="container">
         <div class="project-back">
-          <a class="btn btn-outline" href="../projet.html">← Retour aux projets</a>
+          <a href="../projet.html">← Retour aux projets</a>
         </div>
-        <span class="page-kicker">Digital NEXT · Mai et juin 2026</span>
         <h1 class="page-title">Tableau de bord JSM Label</h1>
         <p class="page-subtitle">Le label voulait visualiser l’évolution des données Spotify de ses artistes. J’ai développé une interface Streamlit qui affiche les mesures enregistrées dans Turso.</p>
       </div>
     </section>
 
-    <div class="ornament-divider" aria-hidden="true"></div>
     <section class="section" aria-label="Détails du projet">
       <div class="container project-layout">
         <article class="legal-card">
@@ -56,7 +54,7 @@
           </ul>
           <figure class="project-figure">
             <img src="../image/jsm-label.jpg" alt="Interface de JSM Label pendant les tests">
-            <figcaption class="mono">Interface de JSM Label pendant les tests · Rapport de stage</figcaption>
+            <figcaption class="detail">Interface de JSM Label pendant les tests · Rapport de stage</figcaption>
           </figure>
           <a class="related" href="tursodb.html">Voir la collecte et le stockage dans TursoDB →</a>
         </article>
@@ -67,14 +65,7 @@
           <ul class="feature-list">
             <li><a href="https://github.com/fireworld28/dashboard_jsm" target="_blank" rel="noopener">JSM Label sur GitHub →</a></li>
           </ul>
-          <h2>Outils et technologies</h2>
-          <div class="card-meta">
-              <span class="tag tag-accent">Python</span>
-              <span class="tag tag-accent">Streamlit</span>
-              <span class="tag tag-accent">Plotly</span>
-              <span class="tag tag-accent">Pandas</span>
-              <span class="tag tag-accent">TursoDB</span>
-          </div>
+          <p class="tools-used"><strong>Outils</strong> · Python, Streamlit, Plotly, Pandas, TursoDB</p>
           <h2>Compétences E5</h2>
           <ul class="feature-list">
               <li><strong>B1.2</strong> · Répondre aux incidents et aux demandes d’assistance et d’évolution</li>
@@ -89,7 +80,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p class="mono">© 2025–2026 Jean-Paul SU XU | BTS SIO option SLAM</p>
+      <p class="detail">© 2025–2026 Jean-Paul SU XU | BTS SIO option SLAM</p>
       <ul class="footer-links">
         <li><a href="../fichier%20a%20telecharger/CV%20de%20Jean-Paul%20SuXu.pdf" target="_blank" rel="noopener">CV (PDF)</a></li>
         <li><a href="../fichier%20a%20telecharger/Tableau%20de%20synth%C3%A8se%20E5.pdf" target="_blank" rel="noopener">Tableau de synthèse E5 (PDF)</a></li>

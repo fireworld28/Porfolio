@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mes expériences | Jean-Paul SU XU</title>
   <link rel="stylesheet" href="style.css">
-  <script src="animations.js" defer></script>
+  <script src="arbre.js" defer></script>
+  <script src="navigation.js" defer></script>
 </head>
 <body>
 
@@ -13,7 +14,6 @@
     <div class="reading-progress" aria-hidden="true"></div>
     <div class="nav-container">
       <a href="index.html" class="brand">
-        <span class="brand-badge">BTS SIO · SLAM</span>
         <span>Jean-Paul SU XU</span>
       </a>
       <button type="button" class="menu-toggle" aria-label="Menu de navigation" aria-expanded="false" aria-controls="navigation" hidden>
@@ -21,7 +21,7 @@
       </button>
       <nav id="navigation" aria-label="Navigation principale">
         <ul class="nav-links">
-          <li><a href="index.html">Profil</a></li>
+          <li><a href="index.html">Accueil</a></li>
           <li><a href="formation.html">Formation et E5</a></li>
           <li><a href="experience.html" class="active" aria-current="page">Expérience</a></li>
           <li><a href="projet.html">Projets</a></li>
@@ -35,17 +35,14 @@
   <main>
     <section class="page-hero">
       <div class="container">
-        <span class="page-kicker">BTS SIO · Option SLAM</span>
         <h1 class="page-title">Mes expériences</h1>
-        <p class="page-subtitle">Entre mon stage chez Digital NEXT et les conférences auxquelles je participe, je découvre différentes façons de travailler dans l’informatique.</p>
       </div>
     </section>
 
-    <div class="ornament-divider" aria-hidden="true"></div>
     <section class="section">
       <div class="container">
         <div class="section-header">
-          <h2 class="section-title"><span class="section-index">01 // </span>Mon stage chez Digital NEXT</h2>
+          <h2 class="section-title">Mon stage chez Digital NEXT</h2>
         </div>
         <div class="synthesis-banner">
           <div>
@@ -69,19 +66,14 @@
       </div>
     </section>
 
-    <div class="ornament-divider" aria-hidden="true"></div>
     <section class="section">
       <div class="container">
         <div class="section-header">
-          <h2 class="section-title"><span class="section-index">02 // </span>Autres expériences et événements tech</h2>
+          <h2 class="section-title">Conférences et ateliers</h2>
         </div>
         <div class="grid-2">
           <article class="card">
             <div class="card-body">
-              <div class="card-meta">
-                <span class="tag tag-slam">Autre</span>
-                <span class="mono">Retour d’expérience</span>
-              </div>
               <h3 class="card-title">Ma journée à AsyncConf</h3>
               <p class="card-text">Deux amis m’ont invité à AsyncConf. J’y ai passé la journée sur place et suivi cinq conférences, trois le matin et deux l’après-midi.</p>
               <ul class="feature-list">
@@ -95,39 +87,32 @@
               <a class="btn btn-primary" href="fichier%20a%20telecharger/Compte%20rendu%20AsyncConf%20-%20Portfolio%20BTS%20SIO%20SLAM.pdf" target="_blank" rel="noopener">Lire mon compte rendu AsyncConf (PDF) →</a>
             </div>
           </article>
-          <article class="card">
+          <article class="card" id="claude-workshop">
             <div class="card-body">
-              <div class="card-meta">
-                <span class="tag tag-slam">Autre</span>
-                <span class="tag tag-accent">À venir</span>
-              </div>
-              <h3 class="card-title">Événement Claude d’Anthropic</h3>
-              <p>Je prévois d’assister très bientôt à un événement consacré à Claude. Pour ma veille sur l’IA, j’aimerais voir comment les développeurs utilisent les agents dans leurs outils de travail et comment ils vérifient le code proposé.</p>
-              <!-- TODO : ajouter le compte rendu de l’événement Claude -->
-              <p class="note">Je publierai ici mon compte rendu après l’événement.</p>
+              <h3 class="card-title">Le Claude Workshop à Paris</h3>
+              <p class="card-text">Le 14 décembre 2026, j’ai retrouvé les amis avec qui j’étais allé à AsyncConf aux Déterminés, à Paris. Chedli Ben Hassine, ambassadeur Claude et créateur de Loadia, nous a montré comment il travaille avec plusieurs agents dans Claude Code.</p>
+              <ul class="feature-list">
+                <li>Il décrit son projet dans des fichiers Markdown pour éviter de répéter les mêmes consignes à chaque demande.</li>
+                <li>Un agent répartit ensuite le travail entre d’autres agents spécialisés dans le code, la rédaction ou l’analyse.</li>
+                <li>Les échanges sur les injections de prompt m’ont fait réfléchir aux permissions à donner à un agent. Un fichier qu’il consulte peut contenir des consignes malveillantes.</li>
+              </ul>
+              <p class="card-text">Après les 25 questions du public, j’ai discuté de Loadia avec Chedli et de création d’applications avec Kevin Tabet. Un échange avec un alternant en cybersécurité m’a ramené à <a href="veille_technologique.html">ma veille sur les CVE</a> et aux limites des outils d’IA pour analyser une faille.</p>
+              <a class="btn btn-primary" href="fichier%20a%20telecharger/Claude-Workshop-Paris.pdf" target="_blank" rel="noopener">Lire mon compte rendu du Claude Workshop (PDF) →</a>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <div class="ornament-divider" aria-hidden="true"></div>
     <section class="section">
       <div class="container">
         <div class="section-header">
-          <div>
-            <span class="section-index">03 // Recherche de stage</span>
-            <h2 class="section-title">Je cherche un stage en développement</h2>
-          </div>
+          <h2 class="section-title">Je cherche un stage en développement</h2>
         </div>
 
         <div class="grid-2">
           <div class="card">
             <div class="card-body">
-              <div class="card-meta">
-                <span class="tag tag-slam">BTS SIO · SLAM</span>
-                <span class="mono">Développement SLAM</span>
-              </div>
               <h3 class="card-title">Ce que j’aimerais faire</h3>
               <p class="card-text">
                 J’aimerais rejoindre une équipe qui fait évoluer une application utilisée au quotidien. Voici les missions qui m’intéressent le plus.
@@ -143,10 +128,6 @@
 
           <div class="card">
             <div class="card-body">
-              <div class="card-meta">
-                <span class="tag tag-accent">Contact</span>
-                <span class="mono">Île-de-France</span>
-              </div>
               <h3 class="card-title">Échangeons sur vos projets</h3>
               <p class="card-text">
                 Vous cherchez un stagiaire en Île-de-France ? Je serais ravi de discuter des besoins de votre équipe et de vous présenter mes projets.
@@ -174,7 +155,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p class="mono">© 2025–2026 Jean-Paul SU XU | BTS SIO option SLAM</p>
+      <p class="detail">© 2025–2026 Jean-Paul SU XU | BTS SIO option SLAM</p>
       <ul class="footer-links">
         <li><a href="fichier%20a%20telecharger/CV%20de%20Jean-Paul%20SuXu.pdf" target="_blank" rel="noopener">CV (PDF)</a></li>
         <li><a href="fichier%20a%20telecharger/Tableau%20de%20synth%C3%A8se%20E5.pdf" target="_blank" rel="noopener">Tableau de synthèse E5 (PDF)</a></li>

@@ -5,7 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Veille technologique | Jean-Paul SU XU</title>
   <link rel="stylesheet" href="style.css">
-  <script src="animations.js" defer></script>
+  <script src="arbre.js" defer></script>
+  <script src="navigation.js" defer></script>
+  <script src="veille.js" defer></script>
 </head>
 <body>
 
@@ -13,7 +15,6 @@
     <div class="reading-progress" aria-hidden="true"></div>
     <div class="nav-container">
       <a href="index.html" class="brand">
-        <span class="brand-badge">BTS SIO · SLAM</span>
         <span>Jean-Paul SU XU</span>
       </a>
       <button type="button" class="menu-toggle" aria-label="Menu de navigation" aria-expanded="false" aria-controls="navigation" hidden>
@@ -21,7 +22,7 @@
       </button>
       <nav id="navigation" aria-label="Navigation principale">
         <ul class="nav-links">
-          <li><a href="index.html">Profil</a></li>
+          <li><a href="index.html">Accueil</a></li>
           <li><a href="formation.html">Formation et E5</a></li>
           <li><a href="experience.html">Expérience</a></li>
           <li><a href="projet.html">Projets</a></li>
@@ -33,34 +34,20 @@
   </header>
 
   <main>
-    <section class="page-hero">
+    <section class="page-hero veille-hero">
       <div class="container">
-        <span class="page-kicker">Veille technologique · BTS SIO SLAM</span>
-        <h1 class="page-title long-title">Comment l'IA accélère-t-elle la découverte et l'exploitation des failles RCE critiques au cœur des moteurs d'exécution web ?</h1>
-        <p class="page-subtitle">Je code en PHP et en Java. Quand une faille touche le moteur qui exécute mon code, je veux savoir à quel moment un correctif est disponible et de combien de temps je dispose pour l’appliquer.</p>
+        <h1 class="page-title long-title">Quelles CVE faut‑il corriger en priorité et comment l’IA aide‑t‑elle à les découvrir ?</h1>
+        <p class="page-subtitle">Je développe en PHP et en Java. Ma veille porte sur les failles qui permettent d’exécuter du code à distance (RCE). Pour chaque référence CVE, je vérifie quels serveurs sont exposés, si un correctif existe et quelles attaques ont réellement abouti.</p>
+        <a class="analysis-link" href="#cve">Lire mes trois analyses ↓</a>
       </div>
     </section>
 
-    <div class="ornament-divider" aria-hidden="true"></div>
     <section class="section">
       <div class="container">
         <div class="section-header">
-          <h2 class="section-title"><span class="section-index">01 // </span>Ce que je cherche à comprendre</h2>
-          <span class="tag tag-slam">B1.6 · Organiser son développement professionnel</span>
+          <h2 class="section-title">Mes flux RSS</h2>
         </div>
-        <div class="skill-box">
-          <p>Une faille RCE peut permettre l’exécution de code à distance. Pour chaque cas, je compare la date de la découverte, celle du correctif et celle des premières attaques signalées.</p>
-          <p>Je cherche ensuite ce que les sources confirment sur le rôle de l’IA. Une attaque observée quelques heures après une publication ne suffit pas à prouver qu’un agent IA a participé à sa préparation.</p>
-        </div>
-      </div>
-    </section>
-
-    <div class="ornament-divider" aria-hidden="true"></div>
-    <section class="section">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title"><span class="section-index">02 // </span>Mes sources de veille</h2>
-        </div>
+        <p class="method">Pour ma veille en BTS SIO (compétence B1.6), je pars des alertes du CERT-FR, puis je retrouve chaque fiche sur <a href="https://www.cve.org/">CVE.org</a>. Je compare les dates des correctifs aux observations des équipes de sécurité. Dans mon bilan trimestriel, je distingue les tentatives, les compromissions confirmées et les mesures de précaution.</p>
         <div class="grid-3">
           <article class="feed-panel">
             <h3>CERT-FR · ANSSI</h3>
@@ -107,7 +94,7 @@
                 <span class="feed-meta"><time datetime="2026-12-11">11/12/2026</time></span>
               </li>
               <li class="feed-item">
-                <a href="https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html" target="_blank" rel="noopener">NemesIIS concerne déjà plus de 2 200 serveurs</a>
+                <a href="https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html" target="_blank" rel="noopener">NemesIIS, premier bilan de plus de 2 200 serveurs touchés</a>
                 <span class="feed-meta"><time datetime="2026-12-10">10/12/2026</time></span>
               </li>
               <li class="feed-item">
@@ -121,11 +108,11 @@
           </article>
           <article class="feed-panel">
             <h3>Google Actualités filtré</h3>
-            <p>Les articles des 30 derniers jours sur les agents IA et les failles RCE.</p>
+            <p>Les articles des 30 derniers jours sur les CVE et les failles RCE du web.</p>
             <span class="feed-status">Ma sélection du 13/12/2026</span>
             <ul class="feed-list">
               <li class="feed-item">
-                <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE1MNzN4eTh3VDdJbU5WanRUX0F4UE1hZzB2TW9NZjBDanR2VUg2Q24wTVo1M1FFOEFIdEV1MWJJWWh0TmxwbEhoYk04TWd5NFhESmo2SzJLZ01GMTZQUG4waF9KYzJJZXZnc0VWSENnRVVNSWFCdHdEeFN2alJDdw?oc=5" target="_blank" rel="noopener">NemesIIS et IIS2Bleed (CVE-2026-145705) · Cisco Talos</a>
+                <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE1MNzN4eTh3VDdJbU5WanRUX0F4UE1hZzB2TW9NZjBDanR2VUg2Q24wTVo1M1FFOEFIdEV1MWJJWWh0TmxwbEhoYk04TWd5NFhESmo2SzJLZ01GMTZQUG4waF9KYzJJZXZnc0VWSENnRVVNSWFCdHdEeFN2alJDdw?oc=5" target="_blank" rel="noopener">NemesIIS et IIS2Bleed · Cisco Talos</a>
                 <span class="feed-meta"><time datetime="2026-12-10">10/12/2026</time></span>
               </li>
               <li class="feed-item">
@@ -142,81 +129,92 @@
               </li>
             </ul>
             <div class="resource-links">
-              <a class="btn btn-outline" data-feed="" href="https://news.google.com/rss/search?q=(CVE%20OR%20vulnerability%20OR%20RCE)%20AND%20(%22AI%20agent%22%20OR%20%22agentic%22%20OR%20%22AI-discovered%22%20OR%20%22PHP2Shell%22%20OR%20%22Java4Shell%22%20OR%20%22NemesIIS%22)%20when:30d&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" target="_blank" rel="noopener">Ouvrir le flux RSS →</a>
+              <a class="btn btn-outline" data-feed="" href="https://news.google.com/rss/search?q=(CVE%20OR%20RCE)%20(PHP%20OR%20Java%20OR%20ASP.NET%20OR%20IIS)%20when:30d&amp;hl=en-US&amp;gl=US&amp;ceid=US:en" target="_blank" rel="noopener">Ouvrir le flux RSS →</a>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <div class="ornament-divider" aria-hidden="true"></div>
     <section class="section">
-      <div class="container">
-        <div class="section-header">
-          <h2 class="section-title"><span class="section-index">03 // </span>Mon avis trimestriel (09/2026 au 12/2026)</h2>
+      <div class="container synthesis-banner quarterly">
+        <div>
+          <h2 class="card-title">De 4 302 à 17 240 CVE par mois</h2>
+          <p>Entre janvier et novembre 2026, le nombre mensuel de CVE publiées a quadruplé. Pour choisir les correctifs à appliquer en premier, je regarde surtout si le serveur est accessible depuis Internet et si des intrusions ont déjà été constatées.</p>
+          <p>Le graphique seul ne permet pas de mesurer la part de l’IA dans cette hausse. Wiz explique avoir utilisé des modèles d’IA pour repérer la première faille de PHP2Shell. Pour Java4Shell, les chercheurs de Calif s’en sont servis pour vérifier les conséquences du défaut sur plusieurs applications.</p>
+          <p>Au <a href="experience.html#claude-workshop">Claude Workshop à Paris</a>, les échanges sur les permissions des agents m’ont amené à me demander quels fichiers je laisserais un tel outil lire dans mes propres projets.</p>
         </div>
-        <div class="synthesis-banner quarterly">
-          <div>
-            <h3 class="card-title">Un record de publications</h3>
-            <p>Ce qui m’a frappé cet automne, c’est le rythme des découvertes. En novembre 2026, 17 240 fiches CVE ont été publiées, contre 4 302 en janvier. C’est un record dans les relevés de CVE Tracker. Du 1er au 13 décembre, on en compte déjà 10 192.</p>
-            <p>L’automatisation et les agents IA accélèrent certaines recherches. Le graphique mesure les publications, qui peuvent arriver plusieurs semaines après la découverte. Pour comprendre la part de l’IA, je reviens donc sur trois cas précis.</p>
-          </div>
-          <figure>
-            <img src="image/boom-cve-2026.png" alt="Nombre mensuel de CVE publiées de janvier à novembre 2026, en hausse de 4 302 à 17 240">
-            <figcaption class="mono">Mois complets de 2026 · <a href="https://cve.0xosprey.com/" target="_blank" rel="noopener">Source : cve.0xosprey.com</a></figcaption>
-          </figure>
-        </div>
-        <div class="grid-3">
-          <article class="card">
-            <div class="card-body">
-              <h3 class="card-title">PHP2Shell</h3>
-              <p>Découverte en août 2026. Correctif et publication le 21 octobre 2026.</p>
-              <p class="mono cve-id">CVE-2026-109618 et CVE-2026-109619</p>
-              <p>9.8 / 10 (CVSS 3.1) · 9.2 / 10 (CVSS 4.0)<br><strong>Critique</strong></p>
-              <p class="note">[À compléter : mon avis personnel sur PHP2Shell, son impact sur l'écosystème PHP/Laravel et le rôle de l'IA dans sa découverte.]</p>
-            </div>
-          </article>
-          <article class="card">
-            <div class="card-body">
-              <h3 class="card-title">Java4Shell</h3>
-              <p>Publication le 17 novembre 2026.</p>
-              <p class="mono cve-id">CVE-2026-114938</p>
-              <p>9.2 / 10 (CVSS 4.0 chercheurs) · 8.1 / 10 (CVSS 3.1 Oracle)</p>
-              <p class="note">[À compléter : mon avis personnel sur Java4Shell, ses conditions d'exploitation matérielles AVX-512 et les leçons à retenir pour les serveurs Java.]</p>
-            </div>
-          </article>
-          <article class="card">
-            <div class="card-body">
-              <h3 class="card-title">NemesIIS</h3>
-              <p>Correctif Microsoft le 8 décembre 2026. Exploitation active dès le 9 décembre 2026.</p>
-              <p class="mono cve-id">CVE-2026-142748</p>
-              <p>9.8 / 10 (CVSS 3.1)<br><strong>Critique</strong></p>
-              <p class="note">[À compléter : mon avis personnel sur NemesIIS, la rapidité d'exploitation post-correctif sur IIS / ASP.NET et l'accélération liée à l'IA.]</p>
-            </div>
-          </article>
-        </div>
+        <figure>
+          <img src="image/boom-cve-2026.png" alt="Nombre mensuel de CVE publiées de janvier à novembre 2026, en hausse de 4 302 à 17 240">
+          <figcaption class="detail">Publications mensuelles de janvier à novembre 2026 · <a href="https://cve.0xosprey.com/">CVE Tracker</a></figcaption>
+        </figure>
       </div>
     </section>
 
-    <div class="ornament-divider" aria-hidden="true"></div>
-    <section class="section">
+    <section class="section" id="cve">
       <div class="container">
         <div class="section-header">
-          <h2 class="section-title"><span class="section-index">04 // </span>Ma méthode de veille</h2>
+          <h2 class="section-title">Mes analyses des CVE de l’automne 2026</h2>
+          <div id="recherche" hidden>
+            <label for="filtre">Rechercher une faille ou un numéro CVE</label>
+            <input id="filtre" type="search" placeholder="PHP2Shell, CVE-2026-114938…" aria-controls="analyses">
+          </div>
         </div>
-        <div class="grid-3">
-          <div class="skill-box">
-            <h3>Repérer les alertes</h3>
-            <p>Je commence par les alertes et les avis du CERT-FR pour retrouver les logiciels concernés, la référence CVE et la date du correctif.</p>
-          </div>
-          <div class="skill-box">
-            <h3>Croiser les sources</h3>
-            <p>Je compare les articles de The Hacker News avec ceux que remonte ma recherche Google Actualités. Je vérifie qui a signalé les faits et à quelle date.</p>
-          </div>
-          <div class="skill-box">
-            <h3>Faire le point chaque trimestre</h3>
-            <p>Je reprends la chronologie de chaque cas et les scores publiés. Dans mon bilan, je note ce que je retiens pour mes projets et les questions qui restent ouvertes sur le rôle de l’IA.</p>
-          </div>
+        <p id="aucun-resultat" role="status" hidden>Aucune fiche ne correspond à cette recherche.</p>
+        <div id="analyses">
+          <article class="analyse">
+            <header>
+              <h3>PHP2Shell</h3>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-109618">CVE-2026-109618</a>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-109619">CVE-2026-109619</a>
+              <span>Correctifs du <time datetime="2026-10-21">21 octobre 2026</time></span>
+              <span>CVSS 4.0 · 9,2/10</span>
+            </header>
+            <div>
+              <p>PHP2Shell regroupe deux failles du moteur PHP. Quand la mémoire vient à manquer ou qu’une requête s’interrompt brutalement, PHP peut réutiliser des données invalides et permettre à un attaquant d’exécuter du code à distance sans se connecter. Selon Wiz, PHP faisait alors tourner environ <strong>70 % des sites web</strong>. Le CERT-FR recommandait d’isoler les systèmes concernés en attendant la mise à jour. Le 26 octobre, Dream Research a signalé <strong>25 serveurs compromis</strong> dans une campagne qui combinait PHP2Shell et une faille Linux. Pour moi, PHP2Shell a été un déclic. Même si j’écris une application Laravel avec soin, une faille dans le moteur qui la fait tourner peut l’exposer. C’est ce risque commun à tant de sites dans le monde qui m’a fait prendre la mesure de l’alerte.</p>
+              <div class="references">
+                <a href="https://www.wiz.io/blog/php2shell-php-rce">Wiz</a>
+                <a href="https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-014/">CERT-FR</a>
+                <a href="https://dreamgroup.com/blog/chained-php2shell-exploit-roots-25-servers">Dream Research</a>
+                <a href="https://unit42.paloaltonetworks.com/cve-2026-109618-cve-2026-109619/">Unit 42</a>
+              </div>
+            </div>
+          </article>
+          <article class="analyse">
+            <header>
+              <h3>Java4Shell</h3>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-114938">CVE-2026-114938</a>
+              <span>Correctif du <time datetime="2026-11-17">17 novembre 2026</time></span>
+              <span>CVSS 3.1 · 8,1/10 (Oracle)</span>
+              <span>CVSS 4.0 · 9,2/10 (Calif)</span>
+            </header>
+            <div>
+              <p>Sur certains processeurs compatibles AVX-512 VBMI, une erreur du décodeur Base64 d’OpenJDK peut corrompre la mémoire et permettre l’exécution de code à distance. Du 17 novembre au 14 décembre 2026, GreyNoise a relevé <strong>314 requêtes suspectes</strong> provenant de 11 adresses IP et <strong>aucune intrusion réussie sur ses capteurs</strong>. À mes yeux, Java4Shell a prolongé l’inquiétude suscitée par PHP2Shell à peine un mois plus tôt. Je comprends que les équipes aient été sur leurs gardes, mais j’ai trouvé l’emballement disproportionné au regard des incidents documentés. Pour mes projets Java, mon premier réflexe serait de vérifier la version d’OpenJDK et le processeur du serveur.</p>
+              <div class="references">
+                <a href="https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-016/">CERT-FR</a>
+                <a href="https://www.oracle.com/security-alerts/cspunov2026.html">Oracle</a>
+                <a href="https://java4shell.com/">Calif</a>
+                <a href="https://java4shell.events.greynoise.io/">GreyNoise</a>
+              </div>
+            </div>
+          </article>
+          <article class="analyse">
+            <header>
+              <h3>NemesIIS</h3>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-142748">CVE-2026-142748</a>
+              <span>Correctif du <time datetime="2026-12-08">8 décembre 2026</time></span>
+              <span>CVSS 3.1 · 9,8/10</span>
+            </header>
+            <div>
+              <p>Sur les serveurs Microsoft IIS qui utilisent ASP.NET sous .NET Framework, une seule requête HTTP peut amener le serveur à compiler et à exécuter du code sans authentification. Huntress a recensé 3 247 serveurs touchés le 10 décembre, puis <strong>au moins 3 395 dans environ 3 066 organisations</strong> le 12 décembre. Le NCSC britannique a recommandé d’isoler les systèmes concernés, quitte à interrompre le service. Huntress a vu certains serveurs remis en ligne trop tôt se faire compromettre à nouveau en <strong>5 à 15 minutes</strong>. Moins de deux mois après PHP2Shell, je trouve que l’ampleur de ces attaques a reçu trop peu d’attention. Pour moi, le risque majeur tient au nombre d’organisations qui dépendent de la même technologie Microsoft et au peu de temps dont elles disposent pour réagir.</p>
+              <div class="references">
+                <a href="https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/">CERT-FR</a>
+                <a href="https://www.slcyber.io/research/nemesiis-writeup">Searchlight Cyber</a>
+                <a href="https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet">Huntress</a>
+                <a href="https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet">NCSC britannique</a>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -224,7 +222,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p class="mono">© 2025–2026 Jean-Paul SU XU | BTS SIO option SLAM</p>
+      <p class="detail">© 2025–2026 Jean-Paul SU XU | BTS SIO option SLAM</p>
       <ul class="footer-links">
         <li><a href="fichier%20a%20telecharger/CV%20de%20Jean-Paul%20SuXu.pdf" target="_blank" rel="noopener">CV (PDF)</a></li>
         <li><a href="fichier%20a%20telecharger/Tableau%20de%20synth%C3%A8se%20E5.pdf" target="_blank" rel="noopener">Tableau de synthèse E5 (PDF)</a></li>
@@ -233,90 +231,6 @@
       </ul>
     </div>
   </footer>
-  <script>
-    function readXml(text) {
-      const xml = new DOMParser().parseFromString(text, 'application/xml');
-      return Array.from(xml.querySelectorAll('item'), item => ({
-        title: item.querySelector('title')?.textContent,
-        link: item.querySelector('link')?.textContent,
-        pubDate: item.querySelector('pubDate')?.textContent
-      }));
-    }
-
-    async function loadFeed(source) {
-      const url = source.href;
-      const proxy = 'https://api.rss2json.com/v1/api.json?rss_url=' + encodeURIComponent(url);
-      for (const endpoint of [url, proxy]) {
-        try {
-          const response = await fetch(endpoint, {signal: AbortSignal.timeout(8000)});
-          if (!response.ok) continue;
-          const items = endpoint === url ? readXml(await response.text()) : (await response.json()).items;
-          const valid = items.filter(item => item.title?.trim() && /^https?:\/\//i.test(item.link?.trim()));
-          if (valid.length) {
-            return valid.map(item => ({
-              title: item.title.trim().replace(/\u2014/g, ' | '),
-              link: item.link.trim(),
-              type: source.dataset.feed,
-              date: Date.parse(item.pubDate) || 0
-            })).sort((a, b) => b.date - a.date);
-          }
-        } catch {
-          // Un flux indisponible ne doit pas bloquer les autres sources.
-        }
-      }
-      return [];
-    }
-
-    function article(item) {
-      const row = document.createElement('li');
-      row.className = 'feed-item';
-      const link = document.createElement('a');
-      link.href = item.link;
-      link.target = '_blank';
-      link.rel = 'noopener';
-      link.textContent = item.title;
-      const meta = document.createElement('span');
-      meta.className = 'feed-meta';
-      if (item.date) meta.textContent = new Date(item.date).toLocaleDateString('fr-FR');
-      if (item.type) {
-        const badge = document.createElement('span');
-        badge.className = 'feed-flag';
-        badge.textContent = item.type;
-        meta.append(badge);
-      }
-      row.append(link, meta);
-      return row;
-    }
-
-    async function refreshPanel(panel) {
-      const sources = Array.from(panel.querySelectorAll('a[data-feed]'));
-      const feeds = await Promise.all(sources.map(loadFeed));
-      if (feeds.every(feed => !feed.length)) return;
-
-      // Réserver deux places à chaque flux du CERT-FR, même lors d'une journée riche en avis.
-      const limit = sources.length === 2 ? 2 : 4;
-      const items = feeds.flatMap((feed, index) => {
-        if (feed.length) return feed.slice(0, limit);
-        const type = sources[index].dataset.feed;
-        return Array.from(panel.querySelectorAll('.feed-item'))
-          .filter(row => row.querySelector('.feed-flag')?.textContent === type)
-          .map(row => ({
-            title: row.querySelector('a').textContent,
-            link: row.querySelector('a').href,
-            type,
-            date: Date.parse(row.querySelector('time').dateTime)
-          })).slice(0, limit);
-      });
-      items.sort((a, b) => b.date - a.date);
-      panel.querySelector('.feed-list').replaceChildren(...items.map(article));
-      panel.querySelector('.feed-status').textContent = feeds.every(feed => feed.length)
-        ? 'Flux consulté le ' + new Date().toLocaleDateString('fr-FR')
-        : 'Flux partiel · sélection complétée par mes lectures';
-    }
-
-    document.querySelectorAll('.feed-panel').forEach(refreshPanel);
-  </script>
-
   <button type="button" class="back-top" aria-label="Retour en haut" hidden><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 11l7-7 7 7 M12 4v16"/></svg></button>
 </body>
 </html>
