@@ -4,9 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Formation et épreuve E5 | Jean-Paul SU XU</title>
-  <link rel="stylesheet" href="style.css?v=7">
-  <script src="arbre.js?v=7" defer></script>
-  <script src="navigation.js?v=7" defer></script>
+  <link rel="stylesheet" href="style.css">
+  <script src="animations.js" defer></script>
 </head>
 <body>
 
@@ -14,6 +13,7 @@
     <div class="reading-progress" aria-hidden="true"></div>
     <div class="nav-container">
       <a href="index.html" class="brand">
+        <span class="brand-badge">BTS SIO · SLAM</span>
         <span>Jean-Paul SU XU</span>
       </a>
       <button type="button" class="menu-toggle" aria-label="Menu de navigation" aria-expanded="false" aria-controls="navigation" hidden>
@@ -21,7 +21,7 @@
       </button>
       <nav id="navigation" aria-label="Navigation principale">
         <ul class="nav-links">
-          <li><a href="index.html">Accueil</a></li>
+          <li><a href="index.html">Profil</a></li>
           <li><a href="formation.html" class="active" aria-current="page">Formation et E5</a></li>
           <li><a href="experience.html">Expérience</a></li>
           <li><a href="projet.html">Projets</a></li>
@@ -35,16 +35,21 @@
   <main>
     <section class="page-hero">
       <div class="container">
-        <h1 class="page-title">Ma formation et l’épreuve E5</h1>
+        <span class="page-kicker">Campus Charles de Foucauld</span>
+        <h1  class="page-title long-title" >Ma formation et l’épreuve E5</h1>
         <p class="page-subtitle">Au lycée, j’aimais les maths et la physique. En BTS, j’ai retrouvé le plaisir de résoudre un problème étape par étape, cette fois en écrivant du code.</p>
       </div>
     </section>
 
     <!-- ÉTABLISSEMENTS & DIPLÔMES -->
+    <div class="ornament-divider" aria-hidden="true"></div>
     <section class="section">
       <div class="container">
         <div class="section-header">
-          <h2 class="section-title">Du lycée au BTS</h2>
+          <div>
+            <span class="section-index">01 // Mon parcours</span>
+            <h2 class="section-title">Du lycée au BTS</h2>
+          </div>
         </div>
 
         <div class="grid-2">
@@ -54,9 +59,13 @@
               <img src="image/campus.jpg" alt="Campus Charles de Foucauld - BTS SIO">
             </div>
             <div class="card-body">
+              <div class="card-meta">
+                <span class="tag tag-slam">Depuis 2025</span>
+                <span class="mono">Promotion 2025–2027</span>
+              </div>
               <h3 class="card-title">BTS SIO, option SLAM</h3>
               <p class="card-text">
-                Depuis 2025, au <strong>Campus Charles de Foucauld</strong>, je prépare le BTS Services informatiques aux organisations. J’ai choisi l’option Solutions logicielles et applications métiers (SLAM).
+                Au <strong>Campus Charles de Foucauld</strong>, je prépare le BTS Services informatiques aux organisations. J’ai choisi l’option Solutions logicielles et applications métiers (SLAM).
               </p>
               <ul class="feature-list">
                 <li>Je développe des applications en Java et des sites en PHP avec Laravel.</li>
@@ -64,6 +73,12 @@
                 <li>En équipe, je planifie les tâches, je teste le code et je documente les choix techniques.</li>
                 <li>Les cours de cybersécurité et de droit m’aident à réfléchir aux accès et à la protection des données.</li>
               </ul>
+              <div class="tech-stack">
+                <span class="tag">Option SLAM</span>
+                <span class="tag">Développement</span>
+                <span class="tag">Base de données</span>
+                <span class="tag">Cybersécurité</span>
+              </div>
             </div>
           </article>
 
@@ -73,11 +88,20 @@
               <img src="image/lycee.jpg" alt="Lycée Charles de Foucauld">
             </div>
             <div class="card-body">
+              <div class="card-meta">
+                <span class="tag tag-accent">2021 – 2024</span>
+                <span class="mono">Mention assez bien</span>
+              </div>
               <h3 class="card-title">Baccalauréat général</h3>
               <p class="card-text">
-                De 2021 à 2024, au <strong>lycée Charles de Foucauld</strong>, j’ai suivi les spécialités mathématiques et physique-chimie. J’ai obtenu mon bac en 2024 avec la mention assez bien.
+                Au <strong>lycée Charles de Foucauld</strong>, j’ai suivi les spécialités mathématiques et physique-chimie. J’ai obtenu mon bac en 2024 avec la mention assez bien.
               </p>
               <p class="card-text">Ce que j’ai gardé de ces cours, c’est l’habitude de décomposer un problème et de vérifier mes résultats. Ça me sert encore quand je cherche d’où vient une erreur dans mon code.</p>
+              <div class="tech-stack">
+                <span class="tag">Mathématiques</span>
+                <span class="tag">Physique-chimie</span>
+                <span class="tag">Mention assez bien</span>
+              </div>
             </div>
           </article>
         </div>
@@ -85,10 +109,14 @@
     </section>
 
     <!-- ÉPREUVE E5 / E4 : PARCOURS DE PROFESSIONNALISATION -->
+    <div class="ornament-divider" aria-hidden="true"></div>
     <section class="section" id="epreuve-e5">
       <div class="container">
         <div class="section-header">
-          <h2 class="section-title">Comment je prépare l’épreuve E5</h2>
+          <div>
+            <span class="section-index">02 // Oral du BTS</span>
+            <h2 class="section-title">Comment je prépare l’épreuve E5</h2>
+          </div>
           <a href="fichier%20a%20telecharger/Tableau%20de%20synth%C3%A8se%20E5.pdf" class="btn btn-primary" download>
             Télécharger le tableau E5 (PDF)
           </a>
@@ -164,7 +192,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p class="detail">© 2025–2026 Jean-Paul SU XU | BTS SIO option SLAM</p>
+      <p class="mono">© 2025–2026 Jean-Paul SU XU | BTS SIO option SLAM</p>
       <ul class="footer-links">
         <li><a href="fichier%20a%20telecharger/CV%20de%20Jean-Paul%20SuXu.pdf" target="_blank" rel="noopener">CV (PDF)</a></li>
         <li><a href="fichier%20a%20telecharger/Tableau%20de%20synth%C3%A8se%20E5.pdf" target="_blank" rel="noopener">Tableau de synthèse E5 (PDF)</a></li>
