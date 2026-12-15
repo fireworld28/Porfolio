@@ -37,9 +37,9 @@ Les pages utilisent du HTML, du CSS et du JavaScript natif. Aucun paquet à inst
 
 ## L’arbre au défilement
 
-La couleur du fond reste la même sur toutes les pages. Sur l’accueil, la branche de `image/feuillage.svg` se dessine autour du portrait.
+La couleur du fond reste la même sur toutes les pages. Le tronc longe la marge gauche. La variable CSS `--axe` aligne le trait vertical, le bourgeon et les trois anneaux. Sur l’accueil, les deux rameaux de `image/feuillage.svg` se dessinent autour du portrait.
 
-Dans `arbre.js`, chaque motif est un dessin SVG. Je dessine une moitié, puis je la reflète avec `scale(-1 1)`. Le motif reste attaché à sa rubrique. Il suit donc le défilement normal de la page. L’accueil court montre la cime. Les pages qui ont deux ou trois rubriques prolongent l’arbre vers le bas.
+Dans `arbre.js`, chaque motif est un dessin SVG. Les traits partent du tronc vers la droite. Un masque CSS en dégradé les rend de plus en plus transparents. Le second masque atténue les traits près des paragraphes. Le motif reste attaché à sa rubrique. Il suit donc le défilement normal de la page. L’accueil court montre la cime. Les pages qui ont deux ou trois rubriques prolongent l’arbre vers le bas.
 
 1. Les branches encadrent [Limbus Company](https://steamcdn-a.akamaihd.net/steam/apps/1973530/logo.png).
 2. Les volutes du tronc entourent [Library of Ruina](https://steamcdn-a.akamaihd.net/steam/apps/1256670/library_600x900.jpg).
@@ -50,6 +50,12 @@ Les emblèmes viennent des visuels Steam de Project Moon et restent la propriét
 Le CSS trace les branches principales à l’ouverture. Pour les ramifications et les motifs suivants, la fonction `tracerArbre` mesure la distance parcourue en pixels. Elle divise cette distance par 460 et limite le résultat entre 0 et 1. Par exemple, après 230 pixels, la moitié du trait est visible. Pour ralentir le dessin, il suffit d’augmenter 460. La hauteur totale de la page sert uniquement à la barre de lecture dans `navigation.js`.
 
 Chaque trait a une longueur normalisée à 1 avec `pathLength`. La propriété CSS `stroke-dashoffset` passe de 1 à 0 pour dévoiler le trait. Si le visiteur a choisi de réduire les animations, tous les motifs s’affichent directement. Le menu et la lecture du contenu restent accessibles sans JavaScript.
+
+## Publication sur GitHub Pages
+
+Les adresses des feuilles de style et des scripts se terminent par `?v=6`. Ce numéro permet au navigateur de distinguer les fichiers de cette version des anciens fichiers en cache. Les noms des fichiers sur le disque restent inchangés. Pour la prochaine mise à jour des styles, remplacer cette valeur dans les pages HTML par un numéro supérieur. Les liens des fiches de projet commencent par `../` car elles se trouvent dans un sous-dossier.
+
+Avant d’insérer les dessins, `arbre.js` vérifie la présence de `--axe`. Si le navigateur reçoit une feuille de style incompatible, le texte reste en place. Par défaut, les SVG décoratifs ont une taille nulle que le CSS remplace.
 
 ## Veille et mises à jour
 

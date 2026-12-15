@@ -8,7 +8,7 @@
 
 :root {
   color-scheme: dark;
-  --bg-primary: #0A0907;
+  --bg-primary: #110f0d;
   --bg-secondary: #110F0B;
   --surface: #16130E;
   --text-main: #F3EDE2;
@@ -21,7 +21,6 @@
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
   --width: min(84%, 1210px);
   --header: 74px;
-  --espace: min(4vw, 60px);
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -73,7 +72,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   position: sticky;
   inset-block-start: 0;
   z-index: 10;
-  background: rgba(10, 9, 7, 0.82);
+  background: rgba(17, 15, 13, .92);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--line);
 }
@@ -173,17 +172,14 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .hero, .page-hero, .section, .site-footer {
   position: relative;
 }
-.hero {
-  --ramure: min(42vw, 605px);
-}
 .hero-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
   align-items: center;
-  padding: 0;
+  padding: clamp(5rem, 7.2vw, 7.5rem) 0 clamp(4.5rem, 6.5vw, 7rem);
 }
-.hero-grid > :first-child { z-index: 1; padding-block: 4rem; }
-.hero h1 { font-size: clamp(2.5rem, 5.4vw, 5rem); letter-spacing: -.045em; }
+.hero-grid > :first-child { z-index: 1; padding-block: 1rem; }
+.hero h1 { font-size: clamp(2.5rem, 5.2vw, 5rem); letter-spacing: -.045em; }
 .hero-role { margin-top: .55rem; font-size: clamp(1.2rem, 2vw, 1.7rem); color: var(--gold); }
 .hero-lead {
   margin: 1.65rem 0 2rem;
@@ -191,21 +187,17 @@ button { font: inherit; color: inherit; cursor: pointer; }
   color: #c6beb1;
   font-size: clamp(1rem, 1.17vw, 1.1rem);
 }
-/* L’anneau du dessin est centré sur le portrait. Le tronc sort à 95 % de sa largeur. */
+/* Portrait au centre des deux rameaux */
 .hero-portrait-card {
   position: relative;
-  width: var(--ramure);
-  aspect-ratio: 620 / 640;
-  justify-self: end;
-  align-self: center;
-  right: calc(-.05 * var(--ramure) - var(--espace));
+  width: min(22.5vw, 350px);
+  aspect-ratio: 340 / 445;
+  justify-self: center;
+  margin-left: 4%;
 }
 .portrait-frame {
   position: absolute;
-  left: 19.05%;
-  top: 28%;
-  width: 49%;
-  height: 61%;
+  inset: 0;
   background: #302516;
   overflow: hidden;
   border: 1px solid var(--gold);
@@ -388,56 +380,110 @@ figcaption { margin-top: .8rem; }
   .btn:active, .back-top:active { transform: none; }
 }
 
-/* Le fond reste de la même couleur, seuls les traits dorés se dessinent. */
-main { position: relative; isolation: isolate; overflow: clip; }
-.section { padding-block: clamp(5.5rem, 8.2vw, 9.5rem); }
+/* Le tronc est aligné sur la marge gauche de toutes les pages. */
+main {
+  --axe: max(5.7%, (100% - 1410px) / 2);
+  --diametre: clamp(72px, 8.6vw, 128px);
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+}
+main::before {
+  content: "";
+  position: absolute;
+  z-index: -2;
+  left: var(--axe);
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: linear-gradient(#e8c67a38, #e8c67a73 47%, #e8c67a29);
+}
+main::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  width: clamp(32px, 3.2vw, 52px);
+  aspect-ratio: 1 / 2;
+  left: var(--axe);
+  top: 2rem;
+  transform: translateX(-50%);
+  background: url("image/bourgeon.svg") center / contain no-repeat;
+  filter: drop-shadow(0 0 3px #f1b65080);
+}
+main > section > .container {
+  width: min(78%, 1210px);
+  margin-left: max(15%, (100% - 1080px) / 2);
+}
+.section { padding-block: clamp(4.5rem, 6.5vw, 7rem); }
 .section:last-child { padding-bottom: 4.5rem; }
-.page-hero { padding-bottom: clamp(5.5rem, 8.2vw, 9.5rem); }
+.page-hero { padding-bottom: clamp(4.5rem, 6.5vw, 7rem); }
 .page-hero .page-title { max-width: 100%; }
 .analysis-link { display: inline-block; margin-top: 1.2rem; }
 main.profile .project-layout { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; }
 .profile .legal-card p + p { margin-top: 1rem; }
 .site-footer { padding-block: 2rem; }
+
+/* Les deux rameaux du portrait reprennent le tracé du premier portfolio. */
 .hero-portrait-card::before {
   content: "";
   position: absolute;
-  inset: 0;
   pointer-events: none;
-  background: url("image/feuillage.svg") center / contain no-repeat;
-  filter: drop-shadow(0 0 4px #f4ac3840);
+  width: 217.65%;
+  aspect-ratio: 740 / 555;
+  top: -12.36%;
+  left: -58.825%;
+  background: url("image/feuillage.svg?v=6") center / contain no-repeat;
+  opacity: .76;
+  filter: drop-shadow(0 0 4px #e8c67a38);
 }
-.hero-portrait-card { mask-image: linear-gradient(black 92%, transparent); }
 
-/* La largeur du motif suit l’écran. Le logo garde les proportions de l’anneau. */
+/* L’anneau reste sur le tronc. Le dégradé ne s’applique qu’aux traits. */
 .motif {
   position: absolute;
   z-index: -1;
   pointer-events: none;
-  width: clamp(900px, 100%, 1900px);
-  aspect-ratio: 1600 / 750;
-  left: 50%;
+  width: var(--diametre);
+  height: var(--diametre);
+  left: var(--axe);
   top: 0;
   transform: translate(-50%, -50%);
-  color: #ffdc91;
+  color: #ebc679;
 }
 .motif svg {
   display: block;
-  width: 100%;
   stroke: currentColor;
   stroke-linejoin: round;
   stroke-linecap: round;
-  mask-image: linear-gradient(transparent, #0001 29%, #0002 34%, black 43%, black 57%, #0002 66%, #0001 71%, transparent);
 }
 .lignes {
-  stroke-width: 1.55;
-  stroke: #f5c46e;
-  opacity: .73;
-  filter: drop-shadow(0 0 3px #efa72f70);
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translateY(-50%);
+  width: clamp(770px, 94vw, 1620px);
+  height: auto;
+  stroke-width: 1.24;
+  opacity: .84;
+  filter: drop-shadow(0 0 3px #efa72f65);
+  --or: linear-gradient(to right, black 2%, #000b 20%, #0007 44%, #0002 73%, transparent 98%);
+  mask-image: var(--or), linear-gradient(transparent, #0002 30%, black 38%, black 61%, #0002 68%, transparent);
+  mask-composite: intersect;
+  aspect-ratio: 1500 / 610;
 }
-.lignes .fin { opacity: .52; stroke-width: 1; }
+.profile .lignes {
+  mask-image: var(--or), linear-gradient(transparent 8%, #0003 20%, black 30%, black 71%, transparent);
+}
+.lignes .fin { opacity: .47; stroke-width: .9; }
 .lignes circle { fill: #ffdf97; }
-.anneaux { stroke-width: 1.6; filter: drop-shadow(0 0 4px #ed9f3c9c); }
-.anneaux circle:first-child { stroke-width: .8; }
+.anneaux {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  stroke-width: 1.6;
+  filter: drop-shadow(0 0 4px #ed9f3c7c);
+}
+.anneaux circle:first-child { fill: var(--bg-primary); stroke-width: .8; }
 .anneaux circle:nth-child(2) { stroke-width: 2.4; }
 .embleme {
   position: absolute;
@@ -447,31 +493,34 @@ main.profile .project-layout { grid-template-columns: repeat(2, minmax(0, 1fr));
   mix-blend-mode: screen;
 }
 .limbus .embleme {
-  width: 4.25%;
-  height: 13.07%;
+  width: 40.5%;
+  height: 58.35%;
   background: url("image/limbus-company.png") 1% 53% / 317% auto no-repeat;
   filter: brightness(1.65);
 }
 .ruina .embleme {
-  width: 6.5%;
-  height: 13.87%;
+  width: 61.9%;
+  height: 61.9%;
   background: url("image/library-of-ruina.jpg") center / 100% auto no-repeat;
 }
 .lobotomy .embleme {
-  width: 4.75%;
-  height: 12%;
+  width: 45.25%;
+  height: 53.57%;
   background: url("image/lobotomy-corporation.png") 0 29% / 338% auto no-repeat;
 }
+.pousse { stroke: #ffe4a2; stroke-width: 1.2; }
 
-.pousse { stroke: #ffe4a2; stroke-width: 1.6; }
-/* Même technique de tracé que sur le premier portfolio. */
 @keyframes dessiner { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
 @keyframes apparaitre { from { opacity: 0; } to { opacity: 1; } }
 @media (prefers-reduced-motion: no-preference) {
-  .hero-portrait-card::before { background-image: url("image/feuillage.svg#anime"); }
+  .hero-portrait-card::before { background-image: url("image/feuillage.svg?v=6#anime"); }
   .motif .lignes path { stroke-dasharray: 1; }
   .limbus .lignes path:not(.pousse) { animation: dessiner 2.3s var(--ease) both; }
-  .limbus .lignes .fin { animation-delay: .35s; }
+  .limbus .profile .lignes {
+  mask-image: var(--or), linear-gradient(transparent 8%, #0003 20%, black 30%, black 71%, transparent);
+}
+.lignes .fin { animation-delay: .35s; }
+  .limbus .feuilles { animation: apparaitre 1.2s .75s both; }
   .limbus .anneaux, .limbus .embleme { animation: apparaitre 1.25s ease-out both; }
   .pousse, .motif:not(.limbus) .lignes path {
     stroke-dashoffset: calc(1px - 1px * var(--trace, 1));
@@ -480,12 +529,26 @@ main.profile .project-layout { grid-template-columns: repeat(2, minmax(0, 1fr));
   .motif:not(.limbus) .anneaux, .motif:not(.limbus) .embleme,
   .motif:not(.limbus) .lignes circle { opacity: var(--trace, 1); transition: opacity .28s ease-out; }
 }
+@media (min-width: 1200px) {
+  .nav-container, .footer-inner { width: min(78%, 1210px); margin-left: max(15%, (100% - 1080px) / 2); }
+}
 @media (max-width: 1020px) {
   main.profile .project-layout { grid-template-columns: 1fr; }
-  .hero { padding-bottom: 2rem; }
+  main > section > .container { width: 81%; margin-left: 13%; }
+  .lignes { stroke-width: 1.65; }
+  .profile .lignes { mask-image: var(--or), linear-gradient(transparent 9%, #0002 24%, black 34%, black 65%, transparent); }
 }
 @media (max-width: 740px) {
-  .hero { padding-bottom: 3rem; }
+  main { --axe: clamp(34px, 9.5%, 50px); --diametre: clamp(63px, 16vw, 76px); }
+  main > section > .container { margin-left: calc(var(--axe) + 1rem); width: calc(95% - var(--axe) - 1rem); }
+  main::after { opacity: .65; }
+  .hero-grid { row-gap: 4.5rem; padding-block: 0 4.75rem; }
+  .hero-portrait-card { width: min(44vw, 240px); margin-left: -3%; }
+  .lignes {
+    stroke-width: 1.85;
+    width: clamp(575px, 100vw, 740px);
+    --or: linear-gradient(to right, black, #000c 30vw, transparent 90vw);
+  }
   .back-top { width: 34px; height: 34px; right: 3px; border-radius: 50%; }
   .analysis-link { margin-top: 2rem; }
 }
@@ -498,7 +561,7 @@ main.profile .project-layout { grid-template-columns: repeat(2, minmax(0, 1fr));
   .nav-links { gap: 1.25rem; }
 }
 @media (max-width: 1199px) {
-  :root { --width: 88%; --espace: 3vw; }
+  :root { --width: 88%; }
   .nav-links { gap: 1rem; }
   .nav-links a { font-size: .83rem; }
 }
@@ -539,8 +602,7 @@ main.profile .project-layout { grid-template-columns: repeat(2, minmax(0, 1fr));
   .menu-open .nav-links { flex-direction: column; align-items: flex-start; }
   .nav-links a { font-size: .92rem; }
   .hero-grid { grid-template-columns: 1.4fr 1fr; }
-  .hero { --ramure: 45vw; }
-  .hero h1 { font-size: 5.6vw; }
+  .hero h1 { font-size: 5.05vw; }
   .hero-lead { max-width: 88%; }
   .hero .btn { min-height: 44px; padding: .68rem; }
   .hero .btn-link { padding-left: 0; }
@@ -555,12 +617,11 @@ main.profile .project-layout { grid-template-columns: repeat(2, minmax(0, 1fr));
   .hero .btn:not(.btn-link) { width: min(90%, 18rem); }
 }
 @media (max-width: 740px) {
-  :root { --width: 86%; --espace: 3.5vw; }
+  :root { --width: 86%; }
   .hero-grid { grid-template-columns: 100%; }
   .hero-grid > :first-child { padding: 3rem 0 0; }
-  .hero h1 { font-size: clamp(2rem, 10.1vw, 3.7rem); }
+  .hero h1 { font-size: clamp(1.75rem, 9.25vw, 3.7rem); }
   .hero-lead { max-width: 57ch; margin: 1.2rem 0 1.45rem; }
-  .hero { --ramure: 90vw; }
   .analyse { grid-template-columns: 1fr; gap: 1.1rem; }
   .grid-2, .competence-grid, .legal-grid { grid-template-columns: 1fr; }
   .grid-3 .card-media { aspect-ratio: 16/9; }

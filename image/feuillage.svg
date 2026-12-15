@@ -1,87 +1,70 @@
-<svg id="anime" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 640" fill="none" stroke="#f7cf80" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5">
+<svg id="anime" xmlns="http://www.w3.org/2000/svg" viewBox="-370 -55 740 555" fill="none" stroke="#e8c67a" stroke-linecap="round" stroke-linejoin="round">
   <style>
-    :target { --trace: pousser; --fondu: ouvrir; }
-    .bois path { stroke-dasharray: 1; animation: var(--trace,none) 2s ease-out both; }
-    .feuilles { animation: var(--fondu,none) 1.2s .75s both; }
+    path, circle { vector-effect: non-scaling-stroke; }
+    .nervure { opacity: .35; }
+    .bourgeons { fill: #f7e3a8; }
+    #bouton, .bourgeons, .sommet { filter: drop-shadow(0 0 4px #e8c67a); }
+    @media (prefers-reduced-motion: no-preference) {
+      :target { --trace: pousser; --fondu: ouvrir; }
+      path { stroke-dasharray: 1; animation: var(--trace,none) 2.4s cubic-bezier(.22,1,.36,1) both; }
+      use[href="#feuille"], .bourgeons { animation: var(--fondu,none) 1.3s .6s both; }
+    }
     @keyframes pousser { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
     @keyframes ouvrir { from { opacity: 0; } to { opacity: 1; } }
   </style>
   <defs>
     <g id="feuille">
-      <path d="M0 0 Q-16 -23 5 -51 Q17 -19 0 0Z" fill="#edb952" fill-opacity=".12"/>
-      <path d="M0 0 Q-4 -21 5 -51" stroke-width=".95"/>
+      <path pathLength="1" d="M0 0Q-16 -21 5 -51Q13 -16 0 0Z" fill="#e8c67a" fill-opacity=".08"/>
+      <path pathLength="1" d="M0 0Q-4 -21 5 -51"/>
     </g>
-    <g id="pousse">
-      <path d="M0 0Q-4 -41 7 -90"/>
-      <use href="#feuille" transform="translate(0 -14) rotate(-34) scale(.8)"/>
-      <use href="#feuille" transform="translate(0 -31) rotate(37) scale(.72)"/>
-      <use href="#feuille" transform="translate(2 -56) rotate(-33) scale(.58)"/>
-      <use href="#feuille" transform="translate(6 -82) rotate(8) scale(.68)"/>
+    <g id="bouton"><circle r="6"/><circle r="3"/></g>
+    <g id="cote"><path pathLength="1" d="M177 389V168A177 177 0 0 0 0 -9"/>
+      <path pathLength="1" class="nervure" d="M189 267V168A189 189 0 0 0 11 -21"/>
+      <path pathLength="1" d="M12 -21Q84 -22 131 20Q160 46 159 84"/>
+      <path pathLength="1" d="M64 -14Q105 -5 144 -8T211 19"/>
+      <use href="#feuille" transform="translate(114 -8) rotate(64) scale(.55)"/>
+      <use href="#feuille" transform="translate(154 -8) rotate(76) scale(.58)"/>
+      <g class="bourgeons"><circle cx="211" cy="19" r="2"/></g>
+      <g transform="translate(45.9 0) scale(.73 1)">
+    <path pathLength="1" d="M148 432C260 380 154 256 260 155Q288 127 288 90"/>
+    <path pathLength="1" d="M184 398C266 317 156 243 222 132Q234 112 233 76"/>
+    <path pathLength="1" d="M199 359C219 282 305 313 313 202"/>
+    <path pathLength="1" d="M198 360Q207 318 263 290Q288 277 289 240"/>
+    <path pathLength="1" d="M207 260C236 197 325 229 333 136"/>
+    <path pathLength="1" d="M220 218C229 179 207 161 257 104"/>
+    <path pathLength="1" d="M246 207Q309 175 309 140"/>
+    <path pathLength="1" d="M196 309C156 235 215 174 195 118Q184 86 200 59"/>
+    <path pathLength="1" d="M203 357C201 413 301 364 310 308"/>
+    <path pathLength="1" class="nervure" d="M163 428C270 384 280 322 255 269S224 190 288 142"/>
+    <path pathLength="1" class="nervure" d="M170 341C169 221 357 294 354 151M160 261C220 126 116 102 189 15"/>
+      <use href="#feuille" transform="translate(219 217) rotate(39) scale(.87)"/>
+      <use href="#feuille" transform="translate(231 184) rotate(20) scale(.58)"/>
+      <use href="#feuille" transform="translate(262 153) rotate(1) scale(.84)"/>
+      <use href="#feuille" transform="translate(281 126) rotate(41) scale(.67)"/>
+      <use href="#feuille" transform="translate(198 155) rotate(-11) scale(.65)"/>
+      <use href="#feuille" transform="translate(216 144) rotate(1) scale(.65)"/>
+      <use href="#feuille" transform="translate(233 86) rotate(-24) scale(.81)"/>
+      <use href="#feuille" transform="translate(217 120) rotate(27) scale(.7)"/>
+      <use href="#feuille" transform="translate(285 193) rotate(21) scale(.5)"/>
+      <use href="#feuille" transform="translate(311 180) rotate(51) scale(.87)"/>
+      <use href="#feuille" transform="translate(229 313) rotate(12) scale(1.12)"/>
+      <use href="#feuille" transform="translate(253 297) rotate(32) scale(.76)"/>
+      <use href="#feuille" transform="translate(289 270) rotate(7) scale(.83)"/>
+      <use href="#feuille" transform="translate(307 245) rotate(33) scale(.85)"/>
+      <use href="#feuille" transform="translate(201 364) rotate(33) scale(1.2)"/>
+      <use href="#feuille" transform="translate(226 383) rotate(46) scale(.95)"/>
+      <use href="#feuille" transform="translate(270 367) rotate(24) scale(.58)"/>
+      <use href="#feuille" transform="translate(292 347) rotate(54) scale(.93)"/>
+    <use href="#bouton" x="288" y="84"/><use href="#bouton" x="313" y="196"/>
+    <g class="bourgeons">
+      <circle cx="200" cy="59" r="2"/><circle cx="333" cy="136" r="2.4"/>
+      <circle cx="310" cy="308" r="2"/><circle cx="257" cy="104" r="1.8"/>
+      <circle cx="289" cy="240" r="1.7"/><circle cx="309" cy="140" r="1.6"/>
     </g>
-    <g id="bourgeon">
-      <circle r="4.5"/><circle r="1.8" fill="#ffe4a0"/>
+      </g>
     </g>
   </defs>
-  <!-- Une branche rejoint l’anneau qui porte le portrait. -->
-  <g class="bois">
-    <path pathLength="1" stroke-width="2.7" d="M589 640C589 515 473 491 494 332S423 97 282 125"/>
-    <path pathLength="1" d="M589 640C589 532 458 480 484 322C500 222 426 111 282 128"/>
-    <path pathLength="1" d="M581 588C558 502 489 467 503 333Q513 225 475 161Q451 123 466 62"/>
-    <path pathLength="1" d="M491 247C442 108 461 145 368 108C331 93 316 73 300 44"/>
-    <path pathLength="1" d="M506 325Q505 267 553 227C599 191 562 149 589 118"/>
-    <path pathLength="1" d="M501 268C520 240 549 237 544 182S502 125 536 72"/>
-    <path pathLength="1" d="M511 254C528 195 493 177 494 109"/>
-    <path pathLength="1" d="M442 158Q407 124 403 83Q400 56 376 35"/>
-    <path pathLength="1" d="M428 143C392 103 420 63 444 41"/>
-    <path pathLength="1" d="M453 166C397 122 364 107 300 110Q271 111 244 88"/>
-    <path pathLength="1" d="M258 125C194 110 147 139 93 117Q59 102 37 108"/>
-    <path pathLength="1" d="M259 129Q192 119 144 155T56 169"/>
-    <path pathLength="1" d="M216 121Q188 117 157 91T89 68"/>
-    <path pathLength="1" d="M200 119Q159 78 188 42M136 125Q117 121 101 94"/>
-    <path pathLength="1" d="M130 164C82 204 117 240 67 268C38 284 47 317 33 332"/>
-    <path pathLength="1" d="M97 206Q82 222 64 218C48 214 47 195 59 195C69 195 68 206 63 205"/>
-    <path pathLength="1" d="M477 374C479 430 427 437 442 505S489 569 476 600"/>
-    <path pathLength="1" d="M509 489C479 411 566 395 567 323Q568 287 591 270"/>
-    <path pathLength="1" d="M492 385C508 330 557 350 537 374C525 386 512 373 520 365"/>
-    <path pathLength="1" d="M512 500Q511 449 559 436T599 387"/>
-    <path pathLength="1" d="M522 524C530 478 555 477 577 458"/>
-    <path pathLength="1" d="M537 557C543 524 567 529 574 506C579 486 558 485 559 495"/>
-    <path pathLength="1" d="M505 498C472 459 455 500 474 507C486 511 489 496 481 498"/>
-  </g>
-  <g class="feuilles">
-    <use href="#pousse" transform="translate(231 122) rotate(-18) scale(.78)"/>
-    <use href="#pousse" transform="translate(151 125) rotate(-53) scale(.89)"/>
-    <use href="#pousse" transform="translate(174 138) rotate(-111) scale(.8)"/>
-    <use href="#pousse" transform="translate(312 108) rotate(-43) scale(.88)"/>
-    <use href="#pousse" transform="translate(397 119) rotate(-28) scale(.92)"/>
-    <use href="#pousse" transform="translate(451 145) rotate(-5) scale(.86)"/>
-    <use href="#pousse" transform="translate(500 202) rotate(11) scale(.83)"/>
-    <use href="#pousse" transform="translate(548 223) rotate(17) scale(.92)"/>
-    <use href="#pousse" transform="translate(517 322) rotate(43) scale(1.02)"/>
-    <use href="#pousse" transform="translate(539 406) rotate(24) scale(.93)"/>
-    <use href="#pousse" transform="translate(92 227) rotate(-153) scale(.72)"/>
-    <use href="#pousse" transform="translate(451 444) rotate(11) scale(.86)"/>
-    <use href="#feuille" transform="translate(87 174) rotate(-89) scale(.87)"/>
-    <use href="#feuille" transform="translate(100 118) rotate(-78) scale(.83)"/>
-    <use href="#feuille" transform="translate(157 91) rotate(-28) scale(.9)"/>
-    <use href="#feuille" transform="translate(352 101) rotate(-62) scale(.85)"/>
-    <use href="#feuille" transform="translate(491 179) rotate(-18) scale(.78)"/>
-    <use href="#feuille" transform="translate(521 130) rotate(32) scale(.9)"/>
-    <use href="#feuille" transform="translate(542 444) rotate(76) scale(.97)"/>
-    <use href="#feuille" transform="translate(554 473) rotate(24) scale(.83)"/>
-    <use href="#feuille" transform="translate(46 297) rotate(-19) scale(.76)"/>
-    <use href="#feuille" transform="translate(525 559) rotate(-57) scale(.9)"/>
-    <use href="#bourgeon" x="188" y="42"/><use href="#bourgeon" x="536" y="72"/>
-    <use href="#bourgeon" x="466" y="62"/><use href="#bourgeon" x="33" y="332"/>
-    <use href="#bourgeon" x="476" y="600"/><use href="#bourgeon" x="599" y="387"/>
-    <g fill="#fff1bc">
-      <circle cx="89" cy="68" r="2"/><circle cx="37" cy="108" r="2"/>
-      <circle cx="300" cy="44" r="2"/><circle cx="376" cy="35" r="2"/>
-      <circle cx="444" cy="41" r="2"/><circle cx="591" cy="270" r="2"/>
-    </g>
-  </g>
-  <path d="M270 140V179M270 147L274 154L270 161L266 154Z" fill="#e1ae53"/>
-  <circle cx="270" cy="126" r="13" fill="#20160b"/>
-  <circle cx="270" cy="126" r="9"/>
-  <path d="M270 121L273 126L270 131L267 126Z" fill="#fff1bc"/>
+  <use href="#cote"/>
+  <use href="#cote" transform="scale(-1 1)"/>
+  <g class="sommet" transform="translate(0 -21)"><circle r="10"/><circle r="7"/></g>
 </svg>
